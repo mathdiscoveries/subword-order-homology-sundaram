@@ -1,0 +1,18 @@
+name = "SubwordOrderHomologySundaram"
+version = "0.1.0"
+defaultTargets = ["SubwordOrderHomologySundaram", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "SubwordOrderHomologySundaram"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

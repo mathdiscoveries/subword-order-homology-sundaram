@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SubwordOrderHomologySundaramChallenge.theorem_A_coeff",
+    "SubwordOrderHomologySundaramChallenge.theorem_A_nonneg",
+    "SubwordOrderHomologySundaramChallenge.theorem_A_eval",
+    "SubwordOrderHomologySundaramChallenge.theorem_A_k_independent",
+    "SubwordOrderHomologySundaramChallenge.lemma_D_support",
+    "SubwordOrderHomologySundaramChallenge.theorem_B_ring_conjecture11",
+    "SubwordOrderHomologySundaramChallenge.betaEval_neg_one",
+    "SubwordOrderHomologySundaramChallenge.pow_sub_one_eq_sum_fallingFact",
+    "SubwordOrderHomologySundaramChallenge.gCoeff_nonneg",
+    "SubwordOrderHomologySundaramChallenge.aCoeff_nonneg",
+    "SubwordOrderHomologySundaramChallenge.theorem_C_character_identity",
+    "SubwordOrderHomologySundaramChallenge.theorem_C_sn_truncated",
+    "SubwordOrderHomologySundaramChallenge.fixed_injective_tuples_card",
+    "SubwordOrderHomologySundaramChallenge.lemma_P_single_missing_rank",
+    "SubwordOrderHomologySundaramChallenge.lemma_P_symmetry",
+    "SubwordOrderHomologySundaramChallenge.lemma_D_lowest_coeff",
+    "SubwordOrderHomologySundaramChallenge.lemma_D_lowest_nonconsec",
+    "SubwordOrderHomologySundaramChallenge.shifted_nonzero_block_count",
+    "SubwordOrderHomologySundaramChallenge.lemma_D_top_coeff",
+    "SubwordOrderHomologySundaramChallenge.sundaram_thm37_interval",
+    "SubwordOrderHomologySundaramChallenge.theorem_F_zero_set_coeff",
+    "SubwordOrderHomologySundaramChallenge.theorem_F_zero_set_expansion",
+    "SubwordOrderHomologySundaramChallenge.theorem_G_odd_coeff_recurrence",
+    "SubwordOrderHomologySundaramChallenge.theorem_G_odd_recurrence",
+    "SubwordOrderHomologySundaramChallenge.theorem_H_even_recurrence",
+    "SubwordOrderHomologySundaramChallenge.theorem_G_kitaev_remmel_coeff",
+    "SubwordOrderHomologySundaramChallenge.theorem_G_kitaev_remmel_eval",
+    "SubwordOrderHomologySundaramChallenge.corollary_G_odd_eval_one",
+    "SubwordOrderHomologySundaramChallenge.corollary_H_even_eval_one"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

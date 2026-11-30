@@ -1,0 +1,245 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 Formalization of the Descent-Counting Polynomial Identity, Zero-Set Expansion, Kitaev-Remmel Identification, and Algebraic Cores Behind Sundaram's Subword-Order Conjectures 1.1 and 1.2"
+  description: "For an n-letter alphabet (n>=2) under subword order and finite nonempty T subseteq [1,k], write H(T) for reduced S_n-homology of the rank-selected order complex. Sundaram (2021) conjectured that H(T) is a nonnegative integer combination of positive tensor powers of V=S_{(n-1,1)}, and that H(T)+(-1)^{|T|}V is a permutation module h-positive on h_{(n-r,1^r)} (r>=2). For k>=0 and T subseteq [1,k], this pure-core Lean 4 formalization (zero Mathlib imports) proves that Sundaram's beta(T)(x) equals sum x^{nz(c)} over sequences c=(c_1,...,c_k) (0<=c_i<=i, c_{k+1}=0) with descents {i in [1,k] : c_i!=0, c_i>=c_{i+1}}=T, proves the zero-set positive expansion over permutation descent counts, proves that P_m(x)=beta({1,3,...,2m-1})(x) equals Kitaev and Remmel's A_{2m}(x) with P_m(1)=E_{2m} and beta({2,4,...,2m})(1)=(2m+1)E_{2m}, and verifies the ring and character identities supporting both conjectures (main results: 3 of 5 in Lean, 2 by written proof; abstract claims: 5 of 8 in Lean, 3 by written proof). Companion page and archive: https://mathdiscoveries.org/results/subword-order-homology-sundaram"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05E18", "05A05", "05E10", "06A07", "20C30"]
+
+sources:
+  - title: "Resolution of Sundaram's Subword-Order Rank-Selected Homology Conjectures 1.1 and 1.2 via a Descent-Counting Polynomial Identity"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/subword-order-homology-sundaram"
+    type: paper
+    location: "https://mathdiscoveries.org/results/subword-order-homology-sundaram"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion preprint (version 4) stating and proving in writing all 29 compared theorems of this package. Main results: 3 of 5 in Lean (60%: Theorem 1 descent-counting polynomial identity, Theorem 4 zero-set positive expansion, and Theorem 5 universal Kitaev-Remmel odd-rank identification) and 2 by written proof (Theorems 2 and 3 resolving Sundaram Conjectures 1.1 and 1.2 using cited homology inputs); abstract claims: 5 of 8 in Lean (62%, adding Corollaries 38 and 39 for P_m(1) = E_{2m} and Q_m(1) = (2m+1)E_{2m}) and 3 by written proof (including the written Frobenius h_n support correction for Sundaram Theorem 7.1(1)). Six additional Lean-classified auxiliary claims in the companion paper (isSubword_iff_sublist, sundaram_thm25_subword_count, stanley_full_ranks, refutation_E_hn_coeff_nonzero, table30_exact_values, and table30_aCoeff_exact_values) remain proved in the included SubwordOrderHomologySundaram library and axiom-printed in Verify.lean (184 of 184 public theorems), but are omitted from Challenge.lean because two (sundaram_thm25_subword_count and stanley_full_ranks) correspond to results of Bjorner (1990) [to check] and four are auxiliary definition checks, numeric witness checks, or table verifications outside the core comparison surface. Conjecture 24 (log-concavity of beta(T)(x)) remains open. Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  - title: "The reflection representation in the homology of subword order"
+    authors:
+      - "Sheila Sundaram"
+    id: "doi:10.5802/alco.184"
+    type: paper
+    location: "https://doi.org/10.5802/alco.184"
+    relationship: independently-proves
+    note: "Algebraic Combinatorics 4(5) (2021), 879-907 (arXiv:2006.13367). Read completely in full text. Poses Conjecture 1.1 and Conjecture 1.2 (p. 880); proves Theorem 3.7 (consecutive-rank intervals [r, r+s], recovered at the Betti-polynomial level in sundaram_thm37_interval), Theorem 4.2 and Proposition 4.3 (one deleted rank and duality, recovered at the Betti-polynomial level in lemma_P_single_missing_rank and lemma_P_symmetry), and Theorem 7.7 (the g_n(m, d) falling-factorial weights and nonnegativity, independently proved in pow_sub_one_eq_sum_fallingFact and gCoeff_nonneg). Also states Theorem 2.5(2) (restating Bjorner's word count, proved in SubwordCount.lean and omitted from Challenge.lean), Theorem 3.2 (restating Bjorner 1990 Theorem 4, conjectured by Bjorner and proved by Stanley, proved at the Betti-polynomial level in BoundaryAndIntervals.lean as stanley_full_ranks and omitted from Challenge.lean), Theorem 2.6, Proposition 5.1, Theorem 5.2 (equations (12)-(14)), Theorem 5.7, Theorem 7.1 (h_n coefficient support), Theorem 7.3, Proposition 7.6, and Lemma 7.9(3)."
+  - title: "Quadrant marked mesh patterns in alternating permutations"
+    authors:
+      - "Sergey Kitaev"
+      - "Jeffrey Remmel"
+    id: "arXiv:1205.0570"
+    type: paper
+    location: "https://arxiv.org/abs/1205.0570"
+    relationship: adapts
+    note: "Seminaire Lotharingien de Combinatoire 68 (2012), Art. B68a (20 pp.). Read completely in full text. Section 2.1, eq. (2) establishes the maximum-element recurrence for A_{2m}(x) counting mmp^(1,0,0,0) on up-down alternating permutations UD_{2m}; this recurrence is formalized and adapted in ZeroSetsAndAlternating.lean to prove the universal odd-rank identification beta({1,3,...,2m-1})(x) = A_{2m}(x) (theorem_G_kitaev_remmel_eval and theorem_G_kitaev_remmel_coeff). Theorem 1 gives the generating function sec(xt)^(1/x)."
+  - title: "Poset topology: tools and applications"
+    authors:
+      - "Michelle L. Wachs"
+    id: "arXiv:math/0602226"
+    type: paper
+    location: "https://arxiv.org/abs/math/0602226"
+    relationship: background
+    note: "Geometric Combinatorics, IAS/Park City Math. Ser. 13, Amer. Math. Soc. (2007), 497-615. Cited sections (Lectures 3.4 and 4.6, Theorem 3.4.1 and Example 4.6.2) read in full text; remainder of the survey unread [to check]."
+  - title: "The symmetric group action on rank-selected posets of injective words"
+    authors:
+      - "Christos A. Athanasiadis"
+    id: "doi:10.1007/s11083-016-9417-9"
+    type: paper
+    location: "https://doi.org/10.1007/s11083-016-9417-9"
+    relationship: background
+    note: "Order 35(1) (2018), 47-56 (arXiv:1606.03829v2). Read completely in full text. Background contrast between rank-selected homology of injective words (Theorems 1.1-1.2, Section 3 eqs. (6)-(7)) and full subword order."
+  - title: "Zigzag diagrams and Martin boundary"
+    authors:
+      - "Pierre Tarrago"
+    id: "doi:10.1214/17-AOP1234"
+    type: paper
+    location: "https://doi.org/10.1214/17-AOP1234"
+    relationship: background
+    note: "The Annals of Probability 46(5) (2018), 2562-2620 (arXiv:1501.07087). Cited sections (Introduction and Section 3.1 describing Viennot's bijection) read in full text; remainder unread [to check]."
+  - title: "Coherent permutations with descent statistic and the boundary problem for the graph of zigzag diagrams"
+    authors:
+      - "Alexander Gnedin"
+      - "Grigori Olshanski"
+    id: "doi:10.1155/IMRN/2006/51968"
+    type: paper
+    location: "https://doi.org/10.1155/IMRN/2006/51968"
+    relationship: background
+    note: "Int. Math. Res. Not. (2006), Art. ID 51968, 1-39 (arXiv:math/0508131v2). Cited sections (Sections 1-2 on the graph of zigzag diagrams and binary subword order) read in full text; remainder unread [to check]."
+  - title: "The Mobius function of generalized subword order"
+    authors:
+      - "Peter R. W. McNamara"
+      - "Bruce E. Sagan"
+    id: "doi:10.1016/j.aim.2012.01.019"
+    type: paper
+    location: "https://doi.org/10.1016/j.aim.2012.01.019"
+    relationship: background
+    note: "Advances in Mathematics 229(5) (2012), 2741-2766 (arXiv:1107.5070v2). Cited section (Section 1, Theorem 1.1 on zero-padded embeddings in generalized subword order) read in full text; remainder unread [to check]."
+  - title: "Koszulity, supersolvability and Stirling representations"
+    authors:
+      - "Ayah Almousa"
+      - "Victor Reiner"
+      - "Sheila Sundaram"
+    id: "arXiv:2404.10858"
+    type: paper
+    location: "https://arxiv.org/abs/2404.10858"
+    relationship: background
+    note: "Preprint (2025). Cited section (Section 6, Proposition 6.1 and eqs. (62)-(63) on field-independent Grothendieck-ring sums of reflection-representation powers) read in full text; remainder unread [to check]."
+  - title: "Distribution of maxima and minima statistics on alternating permutations, Springer numbers, and avoidance of flat POPs"
+    authors:
+      - "Tian Han"
+      - "Sergey Kitaev"
+      - "Philip B. Zhang"
+    id: "arXiv:2408.12865"
+    type: paper
+    location: "https://arxiv.org/abs/2408.12865"
+    relationship: background
+    note: "Preprint (2026). Cited sections (Section 1 and Section 3, Proposition 3.1, Theorem 3.2, Remark 3.3, eq. (14) connecting mmp^(1,0,0,0) to right-to-left maxima on alternating permutations) read in full text; remainder unread [to check]."
+  - title: "Some aspects of groups acting on finite posets"
+    authors:
+      - "Richard P. Stanley"
+    id: "doi:10.1016/0097-3165(82)90017-6"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(82)90017-6"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 32(2) (1982), 132-161. Background citation for rank-selected Cohen-Macaulay poset homology, used in the written homology deductions only via Sundaram (2021) Theorem 5.2 [to check]."
+  - title: "On lexicographically shellable posets"
+    authors:
+      - "Anders Bjorner"
+      - "Michelle L. Wachs"
+    id: "doi:10.1090/S0002-9947-1983-0690055-6"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-1983-0690055-6"
+    relationship: background
+    note: "Trans. Amer. Math. Soc. 277(1) (1983), 323-341. Background citation for CL-shellability preservation under rank selection, used in the written homology deductions only via Wachs (2007) Theorem 3.4.1 [to check]."
+  - title: "The Mobius function of subword order"
+    authors:
+      - "Anders Bjorner"
+    id: "https://zbmath.org/0706.06007"
+    type: paper
+    location: "https://zbmath.org/0706.06007"
+    relationship: background
+    note: "Invariant Theory and Tableaux, IMA Vol. Math. Appl. 19, Springer (1990), 118-124. Background citation for dual CL-shellability of intervals of subword order, the subword count restated in Sundaram (2021) Theorem 2.5(2), and Theorem 4 (conjectured by Bjorner, proved by Stanley, restated in Sundaram 2021 Theorem 3.2) [to check]; the word count (SubwordCount.lean) and Betti-polynomial full-rank formula (stanley_full_ranks in BoundaryAndIntervals.lean) are proved in the included library and omitted from Challenge.lean."
+  - title: "Maximal chains of subwords and up-down sequences of permutations"
+    authors:
+      - "Gerard Viennot"
+    id: "https://zbmath.org/0518.05006"
+    type: paper
+    location: "https://zbmath.org/0518.05006"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 34(1) (1983), 1-14. Unread [to check]; whether Viennot (1983) contains the descent identity of Theorem 1 is not settled."
+  - title: "Generating functions for certain types of permutations"
+    authors:
+      - "Leonard Carlitz"
+      - "Richard Scoville"
+    id: "doi:10.1016/0097-3165(75)90038-2"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(75)90038-2"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 18(3) (1975), 262-275. Unread [to check]; background attribution for the historical origin of (sec t)^q as reported in Han, Kitaev, and Zhang (2026) Remark 3.3."
+
+related_formalizations: []
+
+status:
+  scope: "Main results: 3 of 5 in Lean (60%: Theorem 1 descent-counting polynomial identity, Theorem 4 zero-set positive expansion, and Theorem 5 universal Kitaev-Remmel odd-rank identification) · 2 by written proof (Theorems 2 and 3 resolving Sundaram Conjectures 1.1 and 1.2 via cited homology inputs); abstract claims: 5 of 8 in Lean (62%, adding Corollaries 38 and 39 for P_m(1) = E_{2m} and Q_m(1) = (2m+1)E_{2m}) · 3 by written proof (including the written Frobenius h_n support correction for Sundaram Theorem 7.1(1)). This package compares 29 of the companion paper's 35 Lean-classified claims in Challenge.lean/Solution.lean (all 29 theorems proved in writing in the companion preprint (version 4) with read primary-source attributions); SubwordOrderHomologySundaram/Verify.lean prints the axioms of all 184 public theorems in the included library (zero Mathlib imports, zero sorry, zero native_decide, standard axioms only). Conjecture 24 (log-concavity of beta(T)(x)) remains open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models:
+        - "gemini-3.1-pro"
+        - "gpt-6.2-astra"
+        - "claude-opus-5-5"
+        - "gemini-4-neon-xhigh"
+        - "gemini-4-carbon"
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems built and directed by Tyler B. Hughes (statement-first pure-core Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, governed companion preprint (versions 1-4) and blind cross-family refereeing)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel Lean 4 formalization with zero Mathlib dependencies, blind cross-model back-translation, and statement-fidelity verification."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 29 compared Lean theorems (a subset of the companion paper's 35 Lean-classified claims; independent cross-family statement-fidelity audits confirmed all 29 compared theorems exact against their corresponding companion-paper statements). Six additional Lean-classified auxiliary claims (isSubword_iff_sublist, sundaram_thm25_subword_count, stanley_full_ranks, refutation_E_hn_coeff_nonzero, table30_exact_values, table30_aCoeff_exact_values) are proved in the included SubwordOrderHomologySundaram library and axiom-printed in Verify.lean, but omitted from Challenge.lean because two (sundaram_thm25_subword_count and stanley_full_ranks) correspond to results of Bjorner (1990) [to check] and four are auxiliary definition checks, numeric witness checks, or table verifications outside the core comparison surface. Passing from the formalized descent, ring, and character identities to the S_n-homology modules and Frobenius characteristics in Theorems 2 and 3 (Sundaram Conjectures 1.1 and 1.2) and the h_n Frobenius coefficient correction is proved in writing using cited topological inputs (Sundaram 2021, Wachs 2007, Stanley 1982 [to check], Bjorner 1990 [to check], Bjorner-Wachs 1983 [to check]), so overall companion-paper coverage is 3 of 5 main results in Lean (60%) · 2 by written proof, and 5 of 8 abstract claims in Lean (62%) · 3 by written proof. Conjecture 24 (log-concavity of beta(T)(x)) remains open."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems built and directed by Tyler B. Hughes"
+  notes: "SubwordOrderHomologySundaram/Verify.lean prints the axioms of all 184 public theorems in the included library (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only). Local preflight checks that all 29 compared theorems in Solution.lean match Challenge.lean via kernel-Expr comparison. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "SubwordOrderHomologySundaramChallenge"
+  theorems:
+    - name: "theorem_A_coeff"
+      informal: "For every k, every rank set T subseteq [1, k], and every degree d, the coefficient [x^d] beta(T)(x) equals the number of sequences c in C_k = {0 <= c_i <= i} with descent set Des(c) = T and nz(c) = d."
+    - name: "theorem_A_nonneg"
+      informal: "For every k, every rank set T subseteq [1, k], and every degree d, the coefficient betaCoeff T d of beta(T)(x) is nonnegative."
+    - name: "theorem_A_eval"
+      informal: "For every k, every rank set T subseteq [1, k], and every integer x, beta(T)(x) = sum_{c in C_k, Des(c) = T} x^{nz(c)}."
+    - name: "theorem_A_k_independent"
+      informal: "For k1 <= k2 and every rank set T subseteq [1, k1], the descent-sequence count #{c in C_k : Des(c) = T, nz(c) = d} is the same for k1 and k2."
+    - name: "lemma_D_support"
+      informal: "For every finite nonempty rank set T subseteq [1, k] and every degree d, betaCoeff T d > 0 if and only if |T| <= d <= max T."
+    - name: "theorem_B_ring_conjecture11"
+      informal: "In any commutative ring R and for any v in R and finite nonempty rank set T subseteq [1, k], beta(T)(v) equals sum_{j=0}^{k-1} countDescentSeqs(k, T, j+1) * v^{j+1}, with countDescentSeqs(k, T, d) = 0 for all d < |T|."
+    - name: "betaEval_neg_one"
+      informal: "For every finite nonempty rank set T subseteq [1, k], beta(T)(-1) = (-1)^{|T|}."
+    - name: "pow_sub_one_eq_sum_fallingFact"
+      informal: "For every natural m and integer f, (f - 1)^m = sum_{d=0}^m g(m, d) (f)_d in falling factorials."
+    - name: "gCoeff_nonneg"
+      informal: "For all natural m and all d >= 2, the falling-factorial transition coefficient g(m, d) is nonnegative."
+    - name: "aCoeff_nonneg"
+      informal: "For every k, every rank set T subseteq [1, k], and all d >= 2, a_d(T) = sum_{m=0}^k b_m(T) g(m, d) >= 0."
+    - name: "theorem_C_character_identity"
+      informal: "For every finite nonempty rank set T subseteq [1, k] and every integer f, beta(T)(f - 1) + (-1)^{|T|}(f - 1) = sum_{j=0}^{k-1} a_{j+2}(T) (f)_{j+2}."
+    - name: "theorem_C_sn_truncated"
+      informal: "For every n >= 2, every finite nonempty rank set T subseteq [1, k], and every natural f <= n, beta(T)(f - 1) + (-1)^{|T|}(f - 1) = sum_{2 <= d <= n} a_d(T) (f)_d."
+    - name: "fixed_injective_tuples_card"
+      informal: "For every n, d and every function g : Fin n -> Fin n, the number of ordered injective d-tuples in Fin n fixed pointwise by g equals the falling factorial (fix(g))_d."
+    - name: "lemma_P_single_missing_rank"
+      informal: "For r >= 1 and s >= 1 with k = r + s, beta([1, k] \\ {r})(x) = C(k, r) x^{k-1} + (C(k, r) - 1) x^k, and every other coefficient is zero (beta-polynomial form of Sundaram Theorem 4.2)."
+    - name: "lemma_P_symmetry"
+      informal: "For r >= 1 and s >= 1, beta([1, r + s] \\ {r})(x) = beta([1, r + s] \\ {s})(x) at every degree (beta-polynomial form of Sundaram Proposition 4.3)."
+    - name: "lemma_D_lowest_coeff"
+      informal: "For every rank set T subseteq [1, k], the lowest coefficient b_{|T|}(T) equals the number of valid label tuples (y_1, ..., y_q) with 1 <= y_j <= t_j and y_{j+1} <= y_j whenever t_{j+1} = t_j + 1."
+    - name: "lemma_D_lowest_nonconsec"
+      informal: "For every rank set T subseteq [1, k] containing no consecutive integers, b_{|T|}(T) = prod_{t in T} t."
+    - name: "shifted_nonzero_block_count"
+      informal: "For all naturals a, L and descent list D, the number of length-L positive bounded blocks with entries 1 <= c_j <= a + j and interior descent set D equals C(a + L, L) times the number of permutations in S_L with descent set D."
+    - name: "lemma_D_top_coeff"
+      informal: "For every finite nonempty rank set T subseteq [1, k] with m = max T, the top coefficient b_m(T) equals the number of permutations in S_m with descent set T \\ {m}."
+    - name: "sundaram_thm37_interval"
+      informal: "For r >= 1, s >= 0, and every degree d, b_d([r, r + s]) = C(r + s, d) C(d - 1, s) for d >= s + 1 and 0 otherwise (beta-polynomial form of Sundaram Theorem 3.7)."
+    - name: "theorem_F_zero_set_coeff"
+      informal: "For every rank set T subseteq [1, k] and every degree d, b_d(T) equals the sum of zeroSetWeight(k, T, Z) over all admissible zero sets Z subseteq [1, k] with k - |Z| = d."
+    - name: "theorem_F_zero_set_expansion"
+      informal: "For every rank set T subseteq [1, k] and every integer x, beta(T)(x) equals the positive sum over admissible zero sets Z subseteq [1, k] of zeroSetWeight(k, T, Z) * x^{k - |Z|}."
+    - name: "theorem_G_odd_coeff_recurrence"
+      informal: "For all naturals m and d, the coefficient [x^d] beta({1, 3, ..., 2m + 1})(x) satisfies the anti-diagonal Euler-number recurrence in terms of E_{2j+1} and smaller odd-rank coefficients."
+    - name: "theorem_G_odd_recurrence"
+      informal: "For every natural m and integer x, P_{m+1}(x) = sum_{j+r=m} C(2m+1, 2j+1) E_{2j+1} x^{2j+1} P_r(x)."
+    - name: "theorem_H_even_recurrence"
+      informal: "For every natural m and integer x, Q_{m+1}(x) = E_{2m+2} x^{2m+2} + sum_{j+r=m} C(2m+2, 2j+1) E_{2j+1} x^{2j+1} Q_r(x)."
+    - name: "theorem_G_kitaev_remmel_coeff"
+      informal: "For all naturals m and d, [x^d] beta({1, 3, ..., 2m - 1})(x) equals the number of up-down alternating permutations in UD_{2m} with mmp^(1,0,0,0) statistic equal to d."
+    - name: "theorem_G_kitaev_remmel_eval"
+      informal: "For every natural m and every integer x, beta({1, 3, ..., 2m - 1})(x) = A_{2m}(x), identifying the odd-rank subword-order Betti polynomials with Kitaev and Remmel's (2012) polynomials."
+    - name: "corollary_G_odd_eval_one"
+      informal: "For every natural m, P_m(1) = beta({1, 3, ..., 2m - 1})(1) = E_{2m}, the 2m-th Euler zigzag (secant) number."
+    - name: "corollary_H_even_eval_one"
+      informal: "For every natural m, Q_m(1) = beta({2, 4, ..., 2m})(1) = (2m + 1) E_{2m}."
