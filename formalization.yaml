@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/subword-order-homology-sundaram"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion preprint (version 4) stating and proving in writing all 29 compared theorems of this package. Main results: 3 of 5 in Lean (60%: Theorem 1 descent-counting polynomial identity, Theorem 4 zero-set positive expansion, and Theorem 5 universal Kitaev-Remmel odd-rank identification) and 2 by written proof (Theorems 2 and 3 resolving Sundaram Conjectures 1.1 and 1.2 using cited homology inputs); abstract claims: 5 of 8 in Lean (62%, adding Corollaries 38 and 39 for P_m(1) = E_{2m} and Q_m(1) = (2m+1)E_{2m}) and 3 by written proof (including the written Frobenius h_n support correction for Sundaram Theorem 7.1(1)). Six additional Lean-classified auxiliary claims in the companion paper (isSubword_iff_sublist, sundaram_thm25_subword_count, stanley_full_ranks, refutation_E_hn_coeff_nonzero, table30_exact_values, and table30_aCoeff_exact_values) remain proved in the included SubwordOrderHomologySundaram library and axiom-printed in Verify.lean (184 of 184 public theorems), but are omitted from Challenge.lean because two (sundaram_thm25_subword_count and stanley_full_ranks) correspond to results of Bjorner (1990) [to check] and four are auxiliary definition checks, numeric witness checks, or table verifications outside the core comparison surface. Conjecture 24 (log-concavity of beta(T)(x)) remains open. Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+    note: "Companion preprint (version 4) stating and proving in writing all 29 compared theorems of this package. Main results: 3 of 5 in Lean (60%: Theorem 1 descent-counting polynomial identity, Theorem 4 zero-set positive expansion, and Theorem 5 universal Kitaev-Remmel odd-rank identification) and 2 by written proof (Theorems 2 and 3 resolving Sundaram Conjectures 1.1 and 1.2 using cited homology inputs); abstract claims: 5 of 8 in Lean (62%, adding Corollaries 38 and 39 for P_m(1) = E_{2m} and Q_m(1) = (2m+1)E_{2m}) and 3 by written proof (including the written Frobenius h_n support correction for Sundaram Theorem 7.1(1)). Six additional Lean-classified auxiliary claims in the companion paper (isSubword_iff_sublist, sundaram_thm25_subword_count, stanley_full_ranks, refutation_E_hn_coeff_nonzero, table30_exact_values, and table30_aCoeff_exact_values) remain proved in the included SubwordOrderHomologySundaram library and axiom-printed in Verify.lean (184 of 184 public theorems), but are omitted from Challenge.lean because two (sundaram_thm25_subword_count and stanley_full_ranks) correspond to results of Bjorner (1990) [to check] and four are auxiliary definition checks, numeric witness checks, or table verifications outside the core comparison surface. Conjecture 24 (log-concavity of beta(T)(x)) remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "The reflection representation in the homology of subword order"
     authors:
       - "Sheila Sundaram"
@@ -163,15 +163,15 @@ automation:
         - "claude-opus-5-5"
         - "gemini-4-neon-xhigh"
         - "gemini-4-carbon"
-      framework: "AI systems built and directed by Tyler B. Hughes"
-      tool_setup: "AI systems built and directed by Tyler B. Hughes (statement-first pure-core Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, governed companion preprint (versions 1-4) and blind cross-family refereeing)."
+      framework: "AI systems"
+      tool_setup: "AI systems (statement-first pure-core Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, governed companion preprint (versions 1-4) and blind cross-family refereeing)."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization with zero Mathlib dependencies, blind cross-model back-translation, and statement-fidelity verification."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the 29 compared Lean theorems (a subset of the companion paper's 35 Lean-classified claims; independent cross-family statement-fidelity audits confirmed all 29 compared theorems exact against their corresponding companion-paper statements). Six additional Lean-classified auxiliary claims (isSubword_iff_sublist, sundaram_thm25_subword_count, stanley_full_ranks, refutation_E_hn_coeff_nonzero, table30_exact_values, table30_aCoeff_exact_values) are proved in the included SubwordOrderHomologySundaram library and axiom-printed in Verify.lean, but omitted from Challenge.lean because two (sundaram_thm25_subword_count and stanley_full_ranks) correspond to results of Bjorner (1990) [to check] and four are auxiliary definition checks, numeric witness checks, or table verifications outside the core comparison surface. Passing from the formalized descent, ring, and character identities to the S_n-homology modules and Frobenius characteristics in Theorems 2 and 3 (Sundaram Conjectures 1.1 and 1.2) and the h_n Frobenius coefficient correction is proved in writing using cited topological inputs (Sundaram 2021, Wachs 2007, Stanley 1982 [to check], Bjorner 1990 [to check], Bjorner-Wachs 1983 [to check]), so overall companion-paper coverage is 3 of 5 main results in Lean (60%) · 2 by written proof, and 5 of 8 abstract claims in Lean (62%) · 3 by written proof. Conjecture 24 (log-concavity of beta(T)(x)) remains open."
@@ -179,7 +179,7 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review systems built and directed by Tyler B. Hughes"
+    - "AI review systems"
   notes: "SubwordOrderHomologySundaram/Verify.lean prints the axioms of all 184 public theorems in the included library (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only). Local preflight checks that all 29 compared theorems in Solution.lean match Challenge.lean via kernel-Expr comparison. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
 
 alignment:

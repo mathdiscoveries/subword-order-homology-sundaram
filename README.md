@@ -23,4 +23,4 @@ lake env lean SubwordOrderHomologySundaram/Verify.lean
 
 ## Provenance and Review Status
 
-Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
