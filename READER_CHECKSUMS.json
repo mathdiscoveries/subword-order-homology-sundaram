@@ -1,0 +1,30 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "be3e946bcc8e8f57ec207873d43121f576dd96b66e4c39402e5c471c121ded29",
+      "source_lines": 38,
+      "reader_sha256": "6aa3aa86b5518cea527078f1e1de6b3eb4023096d4069cb35c7bea6e2fc860e2",
+      "reader_lines": 40,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SubwordOrderHomologySundaram/Sanity.lean",
+      "source_sha256": "99f66982f7c6850f164062de5a22eb56dc8535f365ee27dc400daa2de3277953",
+      "source_lines": 465,
+      "reader_sha256": "e99755f81a77e4a202e97cb83843533f9d73ba919659e18c01da558d9120b1b0",
+      "reader_lines": 465,
+      "summary": "standalone module imports normalized"
+    },
+    {
+      "path": "SubwordOrderHomologySundaram/receipt.json",
+      "source_sha256": "a6e7e690aafa263eb19591b76959689d1cdd6af7aa1df210efa63b66414a9711",
+      "source_lines": 4447,
+      "reader_sha256": "34e66657fdbf3f3ea8039cb75c76396a04f2cf3583c74a1a670c80be5cc0287c",
+      "reader_lines": 3884,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    }
+  ]
+}

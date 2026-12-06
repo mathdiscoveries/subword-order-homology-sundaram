@@ -10,7 +10,7 @@ module
 # Core Definitions for `SubwordOrderHomologySundaram`
 
 Exact mirror of the Trusted Definition Surface in `SubwordOrderHomologySundaram.Spec`,
-ensuring kernel-`Expr` identity under `ourotrix check-lean` and Palomar Comparator.
+ensuring kernel-`Expr` identity under pure-kernel verification and Palomar Comparator.
 Zero Mathlib imports, zero `Nat` subtraction, zero `Nat` division, zero `by` blocks.
 -/
 

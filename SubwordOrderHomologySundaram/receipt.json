@@ -1,147 +1,10 @@
 {
   "status": "PASS",
-  "mode": "full_kernel_build",
   "verify_file": "SubwordOrderHomologySundaram/Verify.lean",
   "declarations_verified": 184,
   "axioms_stdout_sha256": "4189d3154abbf41984d13057ebf88b4596edc8bad538f62f2a856414145927f4",
   "kernel_bound": true,
-  "spec_footguns": [
-    {
-      "file": "Spec.lean",
-      "line": 267,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.fallingFact",
-      "snippet": "| d + 1 => fallingFact f d * (f - (d : Int))",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 407,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
-      "snippet": "else if d = r + s then (choose (r + s) r : Int) - 1",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 511,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.nonzeroRunsAux",
-      "snippet": "| [] => if prev < k then [(prev, k - prev)] else []",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 365,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
-      "snippet": "(f - 1) ^ m = sumNat (m + 1) (fun d => gCoeff m d * fallingFact f d)",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 524,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.relDes",
-      "snippet": "(T.filter (fun t => decide (a < t ∧ t < a + L))).map (fun t => t - a)",
-      "details": [
-        "HSub.hSub at Nat"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 311,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
-      "snippet": "NEval a b ((m : Int) - 1)",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 382,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.theorem_C_character_identity",
-      "snippet": "betaEval T (f - 1) + signPow T.length * (f - 1) =",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 391,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
-      "snippet": "betaEval T ((f : Int) - 1) + signPow T.length * ((f : Int) - 1) =",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 610,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
-      "snippet": "isAdmissibleZeroSet k T Z && (k - Z.length == d))).map",
-      "details": [
-        "HSub.hSub at Nat"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 617,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
-      "snippet": "(fun Z => (zeroSetWeight k T Z : Int) * x ^ (k - Z.length))).sum",
-      "details": [
-        "HSub.hSub at Nat"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 625,
-      "kind": "nat_truncating_sub",
-      "declaration": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
-      "snippet": "betaCoeff (oddRanks r) (d - (2 * j + 1))",
-      "details": [
-        "HSub.hSub at Nat"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    }
-  ],
   "fidelity": null,
-  "fidelity_evidence_sha256": "c0644ee8d2144552a0d2521201ad26a232c4b9b88a3ba839d20b23a401421fb4",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -479,13 +342,11 @@
     ],
     "custom_definition_count": 145,
     "spec_comparator_checked": 167,
-    "spec_mismatches": [],
-    "stderr_tail": ""
+    "spec_mismatches": []
   },
   "kernel_fidelity": {
     "ok": true,
     "errors": [],
-    "spec_module": "SubwordOrderHomologySundaram.Spec",
     "statements": {
       "SubwordOrderHomologySundaram.isSubword_iff_sublist": "∀ {m : Nat} (u w : List (Fin m)), SubwordOrderHomologySundaram.isSubword u w = true ↔ u.Sublist w",
       "SubwordOrderHomologySundaram.sundaram_thm25_subword_count": "∀ (m a b : Nat) (u : List (Fin m)), u.length = a → ↑(List.filter (fun (w : List (Fin m)) => SubwordOrderHomologySundaram.isSubword u w) (SubwordOrderHomologySundaram.allWords m b)).length = SubwordOrderHomologySundaram.NEval a b (↑m - 1)",
@@ -851,48 +712,6 @@
       "SubwordOrderHomologySundaram.kitaevRemmelACoeff",
       "SubwordOrderHomologySundaram.mmp1000",
       "SubwordOrderHomologySundaram.kitaevRemmelA"
-    ],
-    "footguns": [
-      {
-        "file": "SubwordOrderHomologySundaram.Spec",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "SubwordOrderHomologySundaram.relDes",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "SubwordOrderHomologySundaram.Spec",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "SubwordOrderHomologySundaram.Spec",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "SubwordOrderHomologySundaram.Spec",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      }
     ],
     "orphan_instances": [],
     "sanity_theorems": [
@@ -2841,24 +2660,1039 @@
         "name": "SubwordOrderHomologySundaramSanity.sanity_allInjectiveTuples_neg",
         "statement": "(SubwordOrderHomologySundaram.allInjectiveTuples 3 2).length ≠ 9"
       }
-    ],
-    "bridges": [],
-    "packet_sha256": "9a3f11ff57085363bcd0f5e444a560a784068dd4fd7c939896d504dd8f9ec0b5"
+    ]
   },
   "target": "SubwordOrderHomologySundaram",
-  "spec_file": "SubwordOrderHomologySundaram/Spec.lean",
-  "blind_spec_file": null,
   "sanity_file": "SubwordOrderHomologySundaram/Sanity.lean",
-  "source_doc": "/Users/tyler/repos/mathdisc/.runs/fleet-top10/lab/papers/subword-order-homology-sundaram/draft2/theoretician/report.md",
-  "source_files": 11,
-  "sources_sha256": "8eff56f75910ccf54bd3b2ce39c372bc654f4dcdabeca0849a7fe947eb36d993",
+  "source_doc": null,
+  "source_files": 10,
+  "sources_sha256": "9daaf6e6ad449b4415adffafd5acf85ebc17a818a078c74f2d59dc98856fd664",
+  "per_file_sha256": {
+    "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
+    "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
+    "SubwordOrderHomologySundaram/Defs.lean": "ab19a47cd5b675e1814b9d75437616e83991126fdd2fb4339188d937935ff80d",
+    "SubwordOrderHomologySundaram/Sanity.lean": "99f66982f7c6850f164062de5a22eb56dc8535f365ee27dc400daa2de3277953",
+    "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
+    "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
+    "SubwordOrderHomologySundaram/TheoremA.lean": "81fcbac2a04603312e50728eab96752d0d431c1e028325e4f7c45caede47a652",
+    "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
+    "SubwordOrderHomologySundaram/Verify.lean": "e03afcecd2d3f4bec6f5d398ff92928895f3d4859646dcd82c2e99beed577e8c",
+    "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1"
+  },
+  "inputs_sha256": {
+    "SubwordOrderHomologySundaram/Verify.lean": "e03afcecd2d3f4bec6f5d398ff92928895f3d4859646dcd82c2e99beed577e8c",
+    "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
+    "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
+    "SubwordOrderHomologySundaram/Defs.lean": "ab19a47cd5b675e1814b9d75437616e83991126fdd2fb4339188d937935ff80d",
+    "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
+    "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
+    "SubwordOrderHomologySundaram/TheoremA.lean": "81fcbac2a04603312e50728eab96752d0d431c1e028325e4f7c45caede47a652",
+    "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
+    "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2c5df8116749e6a356ffe1e3d152a0127b4316c7610bd48d03f61a02f8fceae6"
+  },
+  "per_file_code_signatures": {
+    "SubwordOrderHomologySundaram.lean": {
+      "code_sha256": "eb982e218c3786d4f756b39e6cc0ae72146d1d06a3af6ae08695c00f333c6e05",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": {
+      "code_sha256": "8babb956f90db1dcdf61ef78eff378a844875d35c9f7c6163150062dca6649af",
+      "code_lines": 2290,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          638,
+          false,
+          "mod_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ],
+        [
+          773,
+          false,
+          "decl_doc"
+        ],
+        [
+          779,
+          false,
+          "decl_doc"
+        ],
+        [
+          847,
+          false,
+          "decl_doc"
+        ],
+        [
+          945,
+          false,
+          "decl_doc"
+        ],
+        [
+          990,
+          false,
+          "decl_doc"
+        ],
+        [
+          1080,
+          false,
+          "decl_doc"
+        ],
+        [
+          1170,
+          false,
+          "decl_doc"
+        ],
+        [
+          1192,
+          false,
+          "decl_doc"
+        ],
+        [
+          1523,
+          false,
+          "decl_doc"
+        ],
+        [
+          1561,
+          false,
+          "decl_doc"
+        ],
+        [
+          1649,
+          false,
+          "mod_doc"
+        ],
+        [
+          1649,
+          false,
+          "decl_doc"
+        ],
+        [
+          1897,
+          false,
+          "decl_doc"
+        ],
+        [
+          2252,
+          false,
+          "decl_doc"
+        ],
+        [
+          2275,
+          false,
+          "mod_doc"
+        ],
+        [
+          2275,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/Defs.lean": {
+      "code_sha256": "249ef96135e139b91efea159ca12e15b99220edc7e90e7ffaacb1d0dc663b138",
+      "code_lines": 236,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/Sanity.lean": {
+      "code_sha256": "d41ee17bae5bd60b2a440570ac300468fa8e3626fcafc5b1a58fbbbf67613a2c",
+      "code_lines": 302,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/SubwordCount.lean": {
+      "code_sha256": "8f5095c346cd325fa12c81f2dfa6d3adbcadfc9371c262d3bc6c5ac93eaf1596",
+      "code_lines": 462,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          278,
+          false,
+          "mod_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/SupportAndExamples.lean": {
+      "code_sha256": "1f76cef6f70da37adb93e253a39a626e23fd16d7b641817eedafdce1f9605ce6",
+      "code_lines": 1002,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "mod_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          820,
+          false,
+          "decl_doc"
+        ],
+        [
+          983,
+          false,
+          "decl_doc"
+        ],
+        [
+          988,
+          false,
+          "mod_doc"
+        ],
+        [
+          988,
+          false,
+          "decl_doc"
+        ],
+        [
+          999,
+          false,
+          "mod_doc"
+        ],
+        [
+          999,
+          false,
+          "decl_doc"
+        ],
+        [
+          1000,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/TheoremA.lean": {
+      "code_sha256": "811ff78e1e6c1dbd7f9274222449a50b224ffe13169b4fa4bcd593b5b92dfd52",
+      "code_lines": 1496,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          89,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "mod_doc"
+        ],
+        [
+          416,
+          false,
+          "mod_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          420,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          729,
+          false,
+          "decl_doc"
+        ],
+        [
+          821,
+          false,
+          "mod_doc"
+        ],
+        [
+          821,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          1147,
+          false,
+          "decl_doc"
+        ],
+        [
+          1210,
+          false,
+          "mod_doc"
+        ],
+        [
+          1210,
+          false,
+          "decl_doc"
+        ],
+        [
+          1237,
+          false,
+          "decl_doc"
+        ],
+        [
+          1250,
+          false,
+          "decl_doc"
+        ],
+        [
+          1254,
+          false,
+          "decl_doc"
+        ],
+        [
+          1263,
+          false,
+          "mod_doc"
+        ],
+        [
+          1436,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/TheoremBC.lean": {
+      "code_sha256": "4f3b14012788adb39bdd36e7ce1503349c306ae1f3d7bc417d7ca8a0a1d15070",
+      "code_lines": 1025,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          301,
+          false,
+          "mod_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          525,
+          false,
+          "mod_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          667,
+          false,
+          "decl_doc"
+        ],
+        [
+          695,
+          false,
+          "decl_doc"
+        ],
+        [
+          750,
+          false,
+          "decl_doc"
+        ],
+        [
+          799,
+          false,
+          "decl_doc"
+        ],
+        [
+          828,
+          false,
+          "mod_doc"
+        ],
+        [
+          910,
+          false,
+          "decl_doc"
+        ],
+        [
+          995,
+          false,
+          "mod_doc"
+        ],
+        [
+          995,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/Verify.lean": {
+      "code_sha256": "9dbd7bd25c71b9342e68776b49c358edf4c4967383ee5f7fd1f9e5b0c63ba24b",
+      "code_lines": 186,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": {
+      "code_sha256": "7ac4f0b893bab04c9a2171130dcd8b5b56d1e5261811970a38cf054c854aee9c",
+      "code_lines": 2739,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "mod_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          737,
+          false,
+          "decl_doc"
+        ],
+        [
+          830,
+          false,
+          "decl_doc"
+        ],
+        [
+          897,
+          false,
+          "decl_doc"
+        ],
+        [
+          966,
+          false,
+          "mod_doc"
+        ],
+        [
+          1175,
+          false,
+          "mod_doc"
+        ],
+        [
+          1191,
+          false,
+          "decl_doc"
+        ],
+        [
+          1205,
+          false,
+          "decl_doc"
+        ],
+        [
+          1239,
+          false,
+          "decl_doc"
+        ],
+        [
+          1595,
+          false,
+          "decl_doc"
+        ],
+        [
+          1680,
+          false,
+          "decl_doc"
+        ],
+        [
+          1941,
+          false,
+          "mod_doc"
+        ],
+        [
+          1941,
+          false,
+          "decl_doc"
+        ],
+        [
+          2124,
+          false,
+          "decl_doc"
+        ],
+        [
+          2632,
+          false,
+          "decl_doc"
+        ],
+        [
+          2652,
+          false,
+          "decl_doc"
+        ],
+        [
+          2670,
+          false,
+          "decl_doc"
+        ],
+        [
+          2680,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2c5df8116749e6a356ffe1e3d152a0127b4316c7610bd48d03f61a02f8fceae6",
+    "lakefile.toml": "19b2deef46d36f3bbf4d01489218b9563d2665b0e5f9b8ee46cdf89e9007ad67"
+  },
   "allow_native_decide": false,
-  "fidelity_mode": false,
   "audit": null,
   "sanity": {
     "ok": true,
     "file": "Sanity.lean",
-    "spec_file": "Spec.lean",
     "theorems": [
       "SubwordOrderHomologySundaramSanity.rankSet_1_3",
       "SubwordOrderHomologySundaramSanity.isSubword_iff_sublist_nonvacuous",
@@ -3045,18 +3879,6 @@
     "negative_tests": 71,
     "errors": []
   },
-  "blind_spec": null,
-  "inputs_sha256": {
-    "SubwordOrderHomologySundaram/Verify.lean": "e03afcecd2d3f4bec6f5d398ff92928895f3d4859646dcd82c2e99beed577e8c",
-    "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
-    "SubwordOrderHomologySundaram/Defs.lean": "f7adc037883396b1f522dbdfeb4cdbb31c42d26f3c32a4be05a62697275ab3d1",
-    "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
-    "SubwordOrderHomologySundaram/TheoremA.lean": "81fcbac2a04603312e50728eab96752d0d431c1e028325e4f7c45caede47a652",
-    "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
-    "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
-    "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
-    "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "2c5df8116749e6a356ffe1e3d152a0127b4316c7610bd48d03f61a02f8fceae6"
-  }
+  "axioms_out": "SubwordOrderHomologySundaram/axioms.out",
+  "omitted_internal_source_files": 1
 }

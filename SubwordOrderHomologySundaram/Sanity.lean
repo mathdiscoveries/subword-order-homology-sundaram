@@ -7,7 +7,7 @@ SubwordOrderHomologySundaram).
 -/
 module
 
-public import SubwordOrderHomologySundaram.Spec
+public import SubwordOrderHomologySundaram
 
 /-!
 # Definition Sanity and Non-Vacuity Witnesses for `SubwordOrderHomologySundaram.Spec`
@@ -16,9 +16,9 @@ Every test is a named `theorem` referencing the frozen `SubwordOrderHomologySund
 definitions and proved using only Lean's standard axioms (zero `sorry`, zero
 `native_decide`).
 
-* Exact kernel-bound non-vacuity witnesses for all 19 theorems in `Spec.lean`.
+* Exact kernel-bound non-vacuity witnesses for all 19 theorems in the specification.
 * Affirmative and negative definition calibration tests for every definition on the
-  Trusted Definition Surface of `Spec.lean`.
+  Trusted Definition Surface of the specification.
 -/
 
 @[expose] public section
@@ -52,7 +52,7 @@ private theorem rankSet_1_3 : IsRankSet 3 [1, 3] := by
   simp only [List.mem_cons, List.not_mem_nil, or_false] at ht
   rcases ht with rfl | rfl <;> decide
 
-/-! ### Non-Vacuity Witnesses for All 19 `Spec.lean` Theorems -/
+/-! ### Non-Vacuity Witnesses for All 19 Specification Theorems -/
 
 theorem isSubword_iff_sublist_nonvacuous :
     ∃ (m : Nat), ∃ (_u : List (Fin m)), ∃ (_w : List (Fin m)), True :=
@@ -304,7 +304,7 @@ theorem sanity_rangeWithout_neg : rangeWithout 4 2 ≠ [1, 2, 3] := by decide
 private theorem nonconsec_1_3 : IsNonConsecutive [1, 3] :=
   ⟨by decide, trivial⟩
 
--- Non-vacuity witnesses for all 16 new Draft 2 Spec.lean theorems (zero sorryAx)
+-- Non-vacuity witnesses for all 16 new Draft 2 specification theorems (zero sorryAx)
 theorem lemma_D_lowest_coeff_nonvacuous :
     ∃ (k : Nat), ∃ (T : List Nat), ∃ (_ : IsRankSet k T), True :=
   ⟨3, [1, 3], rankSet_1_3, trivial⟩

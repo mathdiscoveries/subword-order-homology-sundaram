@@ -50,21 +50,6 @@
       "identifier": "https://doi.org/10.1016/j.aim.2012.01.019",
       "relation": "references",
       "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1016/0097-3165(82)90017-6",
-      "relation": "references",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1090/S0002-9947-1983-0690055-6",
-      "relation": "references",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1016/0097-3165(75)90038-2",
-      "relation": "references",
-      "resource_type": "publication-article"
     }
   ],
   "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
