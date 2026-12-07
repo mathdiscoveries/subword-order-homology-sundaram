@@ -4,7 +4,37 @@
   "declarations_verified": 184,
   "axioms_stdout_sha256": "4189d3154abbf41984d13057ebf88b4596edc8bad538f62f2a856414145927f4",
   "kernel_bound": true,
-  "fidelity": null,
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 37,
+    "exact_lean_claims": 35,
+    "lean_coverage_pct": 94.6,
+    "counts_by_fidelity": {
+      "exact": 35,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 2
+    },
+    "errors": [],
+    "unformalized_claims": [
+      {
+        "claim_id": "thm_conj11",
+        "fidelity": "unformalized",
+        "outside_lean_class": "external_literature_not_in_mathlib",
+        "outside_lean_barrier": "The step [H(T)]=β(T)([V]) in R(S_n) uses Björner’s dual CL-shellability of subword intervals (Sundaram, Theorem 2.6), Björner–Wachs on rank selection preserving CL-shellability (Wachs, Theorem 3.4.1), Sundaram’s Proposition 5.1 and Theorem 5.2, equations (12)–(13), for maximal-chain modules, and Stanley’s equivariant rank-selection formula (Sundaram, Theorem 5.2, equation (14)). Equality of complex characters gives the isomorphism of genuine modules. These specialized topological and representation-theoretic identifications enter in writing."
+      },
+      {
+        "claim_id": "thm_conj12",
+        "fidelity": "unformalized",
+        "outside_lean_class": "external_literature_not_in_mathlib",
+        "outside_lean_barrier": "The character of H(T) uses the preceding shellability and equivariant maximal-chain results through thm_conj11. The module conclusion uses determination of complex representations by characters and the Young permutation module characteristic h₁^d h_(n−d) for the stabilizer S₁^d × S_(n−d), with support cited to Sundaram, Theorem 7.3 and the convention h₀=1. The alternative genuineness argument invokes Sundaram’s Theorem 7.7 and Lemma 7.9(3). The integer identity, fixed-tuple counts and nonnegativity used in the main argument are already formalized."
+      }
+    ]
+  },
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2664,7 +2694,6 @@
   },
   "target": "SubwordOrderHomologySundaram",
   "sanity_file": "SubwordOrderHomologySundaram/Sanity.lean",
-  "source_doc": null,
   "source_files": 10,
   "sources_sha256": "9daaf6e6ad449b4415adffafd5acf85ebc17a818a078c74f2d59dc98856fd664",
   "per_file_sha256": {
@@ -3689,7 +3718,9 @@
     "lakefile.toml": "19b2deef46d36f3bbf4d01489218b9563d2665b0e5f9b8ee46cdf89e9007ad67"
   },
   "allow_native_decide": false,
-  "audit": null,
+  "audit": {
+    "ok": true
+  },
   "sanity": {
     "ok": true,
     "file": "Sanity.lean",
@@ -3879,6 +3910,5 @@
     "negative_tests": 71,
     "errors": []
   },
-  "axioms_out": "SubwordOrderHomologySundaram/axioms.out",
   "omitted_internal_source_files": 1
 }

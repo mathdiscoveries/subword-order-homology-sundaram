@@ -1,0 +1,450 @@
+{
+  "schema_version": 2,
+  "target": "SubwordOrderHomologySundaram",
+  "spec_module": "SubwordOrderHomologySundaram.Spec",
+  "sources_sha256": "9daaf6e6ad449b4415adffafd5acf85ebc17a818a078c74f2d59dc98856fd664",
+  "scope": "35 frozen theorem statements and 70 packet definitions, with two additional written main claims tracked separately. Three of five main claims are exact in Lean. The Challenge compares 29 of the 35 formal statements.",
+  "out_of_scope_note": "The two module-theoretic main claims rely on cited external results. The written h_n Frobenius coefficient and the open log-concavity conjecture are outside the Spec and outside the 37 graded rows.",
+  "claims": [
+    {
+      "id": "thm_descent",
+      "informal_statement": "For every k, every rank set T subseteq [1, k], and every degree d, the coefficient [x^d] beta(T)(x) equals the number of sequences c in C_k = {0 <= c_i <= i} with descent set Des(c) = T and nz(c) = d.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_A_coeff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "a68b277fbc8402357e3a8c1c2a2ee897e542da99a8867b386318112e7862f4a0",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_A_coeff_nonvacuous"
+    },
+    {
+      "id": "thm_conj11",
+      "informal_statement": "Let $n\\ge 2$, $k\\ge 1$ and let $T\\subseteq[1,k]$ be nonempty. Then \\[ H(T)\\;\\cong\\bigoplus_{\\substack{c\\in C_k\\\\ \\mathrm{Des}(c)=T}}V^{\\otimes\\mathrm{nz}(c)} \\;=\\;\\bigoplus_{d=|T|}^{\\max T}b_d(T)\\,V^{\\otimes d} \\] as $S_n$-modules, with every $b_d(T)$ a nonnegative integer and every exponent $d$ at least $|T|$, so at least one.",
+      "lean_theorem": "",
+      "fidelity": "unformalized",
+      "counts_as_lean": false,
+      "is_main": true,
+      "outside_lean_class": "external_literature_not_in_mathlib",
+      "outside_lean_barrier": "The step [H(T)]=β(T)([V]) in R(S_n) uses Björner’s dual CL-shellability of subword intervals (Sundaram, Theorem 2.6), Björner–Wachs on rank selection preserving CL-shellability (Wachs, Theorem 3.4.1), Sundaram’s Proposition 5.1 and Theorem 5.2, equations (12)–(13), for maximal-chain modules, and Stanley’s equivariant rank-selection formula (Sundaram, Theorem 5.2, equation (14)). Equality of complex characters gives the isomorphism of genuine modules. These specialized topological and representation-theoretic identifications enter in writing."
+    },
+    {
+      "id": "thm_conj12",
+      "informal_statement": "Let $n\\ge 2$, $k\\ge 1$ and let $T\\subseteq[1,k]$ be nonempty. Then $a_d(T)\\ge 0$ for every $d\\ge 2$, and the virtual module $H(T)+(-1)^{|T|}V$ is the class of the genuine permutation module $\\bigoplus_{d=2}^{n}a_d(T)\\,M_d$. Its Frobenius characteristic is $\\sum_{d=2}^{n}a_d(T)\\,h_1^dh_{n-d}$, which is $h$-positive and supported on $T_2(n)$.",
+      "lean_theorem": "",
+      "fidelity": "unformalized",
+      "counts_as_lean": false,
+      "is_main": true,
+      "outside_lean_class": "external_literature_not_in_mathlib",
+      "outside_lean_barrier": "The character of H(T) uses the preceding shellability and equivariant maximal-chain results through thm_conj11. The module conclusion uses determination of complex representations by characters and the Young permutation module characteristic h₁^d h_(n−d) for the stabilizer S₁^d × S_(n−d), with support cited to Sundaram, Theorem 7.3 and the convention h₀=1. The alternative genuineness argument invokes Sundaram’s Theorem 7.7 and Lemma 7.9(3). The integer identity, fixed-tuple counts and nonnegativity used in the main argument are already formalized."
+    },
+    {
+      "id": "thm_zeroset",
+      "informal_statement": "For every rank set T subseteq [1, k] and every integer x, beta(T)(x) equals the positive sum over admissible zero sets Z subseteq [1, k] of zeroSetWeight(k, T, Z) * x^{k - |Z|}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "ddd8fa0e8698b5b6fefbd370dd91371b932e7da307cf61a4d82489ce2d39746d",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_F_zero_set_expansion_nonvacuous"
+    },
+    {
+      "id": "thm_kitaev",
+      "informal_statement": "For every natural m and every integer x, beta({1, 3, ..., 2m - 1})(x) = A_{2m}(x), identifying the odd-rank subword-order Betti polynomials with Kitaev and Remmel's (2012) polynomials.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_eval",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "e41403722cdfbd14dd73319065ef4bdffe2675b3b3b992b1083d071549d0e03b",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_G_kitaev_remmel_eval_nonvacuous"
+    },
+    {
+      "id": "lem_greedy",
+      "informal_statement": "For all words $u,w$ over an alphabet of size $m$, the greedy left-to-right test (\\texttt{isSubword}) accepts $(u,w)$ if and only if $u$ is a subsequence of $w$ (\\texttt{List.Sublist}).",
+      "lean_theorem": "SubwordOrderHomologySundaram.isSubword_iff_sublist",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "e90f7df05c56c03ec9eb3c1d74d45f7cdb22a200c89d247d5fdf470dd97ec834",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.isSubword_iff_sublist_nonvacuous"
+    },
+    {
+      "id": "prop_count",
+      "informal_statement": "For all natural numbers $m$, $a$, $b$ and every word $u$ of length $a$ over an alphabet of size $m$, the number of words $w$ of length $b$ with $u\\le w$ equals $N(a,b)(m-1)=\\sum_{i:\\,a+i\\le b}\\binom{b}{i}(m-1)^i$.",
+      "lean_theorem": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "eefca963934907050a4d2c92580b7214ebd3a4af8acd13d1a90609ce4ad73a90",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.sundaram_thm25_subword_count_nonvacuous"
+    },
+    {
+      "id": "cor_eval",
+      "informal_statement": "For every k, every rank set T subseteq [1, k], and every integer x, beta(T)(x) = sum_{c in C_k, Des(c) = T} x^{nz(c)}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_A_eval",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "0e265d3eab5b9d5f8fe13f5c6b7c53c035554ac21dc9c18041133b325dbc29b4",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_A_eval_nonvacuous"
+    },
+    {
+      "id": "cor_nonneg",
+      "informal_statement": "For every k, every rank set T subseteq [1, k], and every degree d, the coefficient betaCoeff T d of beta(T)(x) is nonnegative.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_A_nonneg",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "8b6069a2601dfa483161656c74cdcaaa42f60708bf07b14a49aaac9b1de85d43",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_A_nonneg_nonvacuous"
+    },
+    {
+      "id": "prop_kindep",
+      "informal_statement": "For k1 <= k2 and every rank set T subseteq [1, k1], the descent-sequence count #{c in C_k : Des(c) = T, nz(c) = d} is the same for k1 and k2.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_A_k_independent",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "2cd193dc96b362dcb3d4327b3e19e8191a6e82bb396441ce4decbf9dd37e4d48",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_A_k_independent_nonvacuous"
+    },
+    {
+      "id": "prop_support",
+      "informal_statement": "For every finite nonempty rank set T subseteq [1, k] and every degree d, betaCoeff T d > 0 if and only if |T| <= d <= max T.",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_D_support",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "69b3f02299ea6eed99760e71caf2905b2270a9815a5b36b2afd520332aece10f",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_D_support_nonvacuous"
+    },
+    {
+      "id": "prop_ring",
+      "informal_statement": "In any commutative ring R and for any v in R and finite nonempty rank set T subseteq [1, k], beta(T)(v) equals sum_{j=0}^{k-1} countDescentSeqs(k, T, j+1) * v^{j+1}, with countDescentSeqs(k, T, d) = 0 for all d < |T|.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_B_ring_conjecture11",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d866d33b1d8aefc4838e1139472be5f87fe384c8d1d9375849c4ea31ad47e50f",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_B_ring_conjecture11_nonvacuous"
+    },
+    {
+      "id": "lem_minusone",
+      "informal_statement": "For every finite nonempty rank set T subseteq [1, k], beta(T)(-1) = (-1)^{|T|}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.betaEval_neg_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "37f025f093bbb1bfa90578f570b5b1ca32b608b60c3f463fea301ad0f1326c58",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.betaEval_neg_one_nonvacuous"
+    },
+    {
+      "id": "lem_falling",
+      "informal_statement": "For every natural m and integer f, (f - 1)^m = sum_{d=0}^m g(m, d) (f)_d in falling factorials.",
+      "lean_theorem": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "79e7edbd465b53dcae9fcff0fe036edfea6b10b68461d2d49dda4c992e6bfb1f",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.pow_sub_one_eq_sum_fallingFact_nonvacuous"
+    },
+    {
+      "id": "lem_gnonneg",
+      "informal_statement": "For all natural m and all d >= 2, the falling-factorial transition coefficient g(m, d) is nonnegative.",
+      "lean_theorem": "SubwordOrderHomologySundaram.gCoeff_nonneg",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "103adae85124c3c769f98a1140397b1dbfd1cf09ff15a2cbbcd2d2616c2d2672",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.gCoeff_nonneg_nonvacuous"
+    },
+    {
+      "id": "cor_anonneg",
+      "informal_statement": "For every k, every rank set T subseteq [1, k], and all d >= 2, a_d(T) = sum_{m=0}^k b_m(T) g(m, d) >= 0.",
+      "lean_theorem": "SubwordOrderHomologySundaram.aCoeff_nonneg",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "529d8541038cf0af9d396e9b40519e6d8927b65bd8144db92b8da46ad6110079",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.aCoeff_nonneg_nonvacuous"
+    },
+    {
+      "id": "prop_charid",
+      "informal_statement": "For every finite nonempty rank set T subseteq [1, k] and every integer f, beta(T)(f - 1) + (-1)^{|T|}(f - 1) = sum_{j=0}^{k-1} a_{j+2}(T) (f)_{j+2}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_C_character_identity",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "c4daf07c6ec66904baacaea13f97ca60d6dff4afc9fe4d2742cc9f34da1c5033",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_C_character_identity_nonvacuous"
+    },
+    {
+      "id": "cor_truncated",
+      "informal_statement": "For every n >= 2, every finite nonempty rank set T subseteq [1, k], and every natural f <= n, beta(T)(f - 1) + (-1)^{|T|}(f - 1) = sum_{2 <= d <= n} a_d(T) (f)_d.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "5608333fb192b1c864d0f0bf569e18485a6908b5f6c9fad0664248c6c50d5206",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_C_sn_truncated_nonvacuous"
+    },
+    {
+      "id": "lem_tuples",
+      "informal_statement": "For every n, d and every function g : Fin n -> Fin n, the number of ordered injective d-tuples in Fin n fixed pointwise by g equals the falling factorial (fix(g))_d.",
+      "lean_theorem": "SubwordOrderHomologySundaram.fixed_injective_tuples_card",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "1a0567dc5dd20ec4378888b0520a531c1a4636ed162070871c7f2bf86f2575b5",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.fixed_injective_tuples_card_nonvacuous"
+    },
+    {
+      "id": "prop_hn",
+      "informal_statement": "For every nonempty $T\\subseteq[1,k]$, $\\beta(T)(-1)\\neq 0$. For $T=\\{1\\}$ the polynomial is $\\beta(\\{1\\})(x)=x$, that is $b_1(\\{1\\})=1$ and $b_d(\\{1\\})=0$ for $d\\neq 1$, and $\\beta(\\{1\\})(-1)=-1$.",
+      "lean_theorem": "SubwordOrderHomologySundaram.refutation_E_hn_coeff_nonzero",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "0188fb57e146add1862f826c5ccd0c04c06eb50f1f4fcc8ece305eda04434a09",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.refutation_E_hn_coeff_nonzero_nonvacuous"
+    },
+    {
+      "id": "prop_table",
+      "informal_statement": "For each of the seven rank sets $T$ in Table `tab:values`, every term $c\\,x^d$ displayed in the $\\beta(T)(x)$ column satisfies $b_d(T)=c$.",
+      "lean_theorem": "SubwordOrderHomologySundaram.table30_exact_values",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "38c23f103d218387a69bd4492e4ad0038c9e06b3083abcb658534b05438f1ff6",
+      "nonvacuous_witness": ""
+    },
+    {
+      "id": "prop_table_a",
+      "informal_statement": "For each of the seven rank sets $T$ in Table `tab:values`, every integer displayed in the $a_2(T),\\dots,a_{\\max T}(T)$ column equals $a_d(T)$, and for $T=\\{1\\}$ we have $a_2(\\{1\\})=0$.",
+      "lean_theorem": "SubwordOrderHomologySundaram.table30_aCoeff_exact_values",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "215c5e5d1181f82325476ab48288f0a8d0b413a6694fb633045b2ff214ddfd3b",
+      "nonvacuous_witness": ""
+    },
+    {
+      "id": "prop_lowest",
+      "informal_statement": "For every rank set T subseteq [1, k], the lowest coefficient b_{|T|}(T) equals the number of valid label tuples (y_1, ..., y_q) with 1 <= y_j <= t_j and y_{j+1} <= y_j whenever t_{j+1} = t_j + 1.",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_D_lowest_coeff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "3ae81aab73c50e2061aa56513dc14f13972e4f76eaec09179163cad7e7c2dc8d",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_D_lowest_coeff_nonvacuous"
+    },
+    {
+      "id": "cor_lowest_nonconsec",
+      "informal_statement": "For every rank set T subseteq [1, k] containing no consecutive integers, b_{|T|}(T) = prod_{t in T} t.",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_D_lowest_nonconsec",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "28bcaa8ba255514c995162992f0a40abe8d85c344c04651dad2633b8853363c3",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_D_lowest_nonconsec_nonvacuous"
+    },
+    {
+      "id": "lem_shifted_block",
+      "informal_statement": "For all naturals a, L and descent list D, the number of length-L positive bounded blocks with entries 1 <= c_j <= a + j and interior descent set D equals C(a + L, L) times the number of permutations in S_L with descent set D.",
+      "lean_theorem": "SubwordOrderHomologySundaram.shifted_nonzero_block_count",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "77a72b86b00fb01ce3fe822bc0aee1986ff495ee62723b3d72eff42c978cf80d",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.shifted_nonzero_block_count_nonvacuous"
+    },
+    {
+      "id": "prop_top",
+      "informal_statement": "For every finite nonempty rank set T subseteq [1, k] with m = max T, the top coefficient b_m(T) equals the number of permutations in S_m with descent set T \\ {m}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_D_top_coeff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "e8730bed6231caa811aec260b77faf59e05c1c9274456229bbbdc416952c2077",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_D_top_coeff_nonvacuous"
+    },
+    {
+      "id": "prop_interval",
+      "informal_statement": "For r >= 1, s >= 0, and every degree d, b_d([r, r + s]) = C(r + s, d) C(d - 1, s) for d >= s + 1 and 0 otherwise (beta-polynomial form of Sundaram Theorem 3.7).",
+      "lean_theorem": "SubwordOrderHomologySundaram.sundaram_thm37_interval",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "160223d4bddc66a29d17efda88340652969f6a774b00f97e8e3ec8decab8472e",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.sundaram_thm37_interval_nonvacuous"
+    },
+    {
+      "id": "cor_fullranks",
+      "informal_statement": "For all natural numbers $s\\ge 0$ and $d\\ge 0$, $b_d([1,s+1])=1$ if $d=s+1$ and $b_d([1,s+1])=0$ otherwise; equivalently $\\beta([1,s+1])(x)=x^{s+1}$.",
+      "lean_theorem": "SubwordOrderHomologySundaram.stanley_full_ranks",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "e162d03d4e58b5d3b1e68671082168f723cd46d8f6e671a7f11ee4d2fa9a5f18",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.stanley_full_ranks_nonvacuous"
+    },
+    {
+      "id": "prop_missing",
+      "informal_statement": "For r >= 1 and s >= 1 with k = r + s, beta([1, k] \\ {r})(x) = C(k, r) x^{k-1} + (C(k, r) - 1) x^k, and every other coefficient is zero (beta-polynomial form of Sundaram Theorem 4.2).",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "71630aee53bae02c12eb9bfd5f156dc26a95db4b50560ac7157b5726d71645a2",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_P_single_missing_rank_nonvacuous"
+    },
+    {
+      "id": "cor_duality",
+      "informal_statement": "For r >= 1 and s >= 1, beta([1, r + s] \\ {r})(x) = beta([1, r + s] \\ {s})(x) at every degree (beta-polynomial form of Sundaram Proposition 4.3).",
+      "lean_theorem": "SubwordOrderHomologySundaram.lemma_P_symmetry",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d352040ed9383f236c1f555adacc157964852f307580d3bb7588cd088962e8e2",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.lemma_P_symmetry_nonvacuous"
+    },
+    {
+      "id": "prop_zeroset_coeff",
+      "informal_statement": "For every rank set T subseteq [1, k] and every degree d, b_d(T) equals the sum of zeroSetWeight(k, T, Z) over all admissible zero sets Z subseteq [1, k] with k - |Z| = d.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "52535c2561f7209aa75ab5a4b025b21373f6a53f438a7f8e97954e71d36777ba",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_F_zero_set_coeff_nonvacuous"
+    },
+    {
+      "id": "prop_odd_coeff_rec",
+      "informal_statement": "For all naturals m and d, the coefficient [x^d] beta({1, 3, ..., 2m + 1})(x) satisfies the anti-diagonal Euler-number recurrence in terms of E_{2j+1} and smaller odd-rank coefficients.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "e0dfc0e9e725779a4015516e7d95299743c8e045d79ff10918274825c8f67653",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_G_odd_coeff_recurrence_nonvacuous"
+    },
+    {
+      "id": "prop_odd_rec",
+      "informal_statement": "For every natural m and integer x, P_{m+1}(x) = sum_{j+r=m} C(2m+1, 2j+1) E_{2j+1} x^{2j+1} P_r(x).",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_G_odd_recurrence",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "b2d1fe71d6f544b9ec1bdcb9d4922b222052406cc1860da0a4000d9373b63b1e",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_G_odd_recurrence_nonvacuous"
+    },
+    {
+      "id": "prop_even_rec",
+      "informal_statement": "For every natural m and integer x, Q_{m+1}(x) = E_{2m+2} x^{2m+2} + sum_{j+r=m} C(2m+2, 2j+1) E_{2j+1} x^{2j+1} Q_r(x).",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_H_even_recurrence",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "38b051e81d6ad7862f6f48d44d0e87d3aa92658201d7c84bd362a617f385128f",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_H_even_recurrence_nonvacuous"
+    },
+    {
+      "id": "cor_kitaev_coeff",
+      "informal_statement": "For all naturals m and d, [x^d] beta({1, 3, ..., 2m - 1})(x) equals the number of up-down alternating permutations in UD_{2m} with mmp^(1,0,0,0) statistic equal to d.",
+      "lean_theorem": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_coeff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "970f5a7c7abe043bb2287c76e03f7a7ed3be209f512396f8b115df17ca905975",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.theorem_G_kitaev_remmel_coeff_nonvacuous"
+    },
+    {
+      "id": "cor_odd_eval1",
+      "informal_statement": "For every natural m, P_m(1) = beta({1, 3, ..., 2m - 1})(1) = E_{2m}, the 2m-th Euler zigzag (secant) number.",
+      "lean_theorem": "SubwordOrderHomologySundaram.corollary_G_odd_eval_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "65240a269145ca7637187a5e5219942845de291f105f0d2e4d721b595a3313df",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.corollary_G_odd_eval_one_nonvacuous"
+    },
+    {
+      "id": "cor_even_eval1",
+      "informal_statement": "For every natural m, Q_m(1) = beta({2, 4, ..., 2m})(1) = (2m + 1) E_{2m}.",
+      "lean_theorem": "SubwordOrderHomologySundaram.corollary_H_even_eval_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "d2e4a487298042354d1e031c1330a339ed0101a028a79b612542949a2d4230d4",
+      "nonvacuous_witness": "SubwordOrderHomologySundaramSanity.corollary_H_even_eval_one_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.fallingFact",
+      "justification": "f−(d:Int) is integer subtraction and can be negative. For natural f<d the product already has a zero factor.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
+      "justification": "The subtraction is from a binomial already cast to Int. The lower degree is tested with d+1=k, without Nat subtraction.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.nonzeroRunsAux",
+      "justification": "In the terminal branch prev<k gives k−prev>0. Before a zero, prev+1<z gives z−prev≥2 and z−prev−1≥1. The guards suffice even for malformed input lists.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "justification": "The quantified f is Int, so f−1 is signed and is −1 at zero.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.relDes",
+      "justification": "The filter requires a<t<a+L before mapping t to t−a. The result is positive and strictly below L.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
+      "justification": "The alphabet size is cast to Int before subtracting one. An empty alphabet therefore evaluates N at −1.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.theorem_C_character_identity",
+      "justification": "Both occurrences of f−1 use the unrestricted integer binder and preserve the sign.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
+      "justification": "Both subtractions cast f from Nat to Int before subtracting one. The upper cutoff j+2≤n uses addition.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
+      "justification": "Every candidate Z is taken from sublists of the length-k range1 k. Its length is at most k before the degree comparison, independently of admissibility.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "justification": "The exponent is formed only for a sublist of 1..k. Its cardinality is at most k, so the exponent equals the complement size.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
+      "justification": "The subtraction in the contributing branch is guarded by 2j+1≤d. The other branch returns zero and contributes no shifted coefficient.",
+      "blocking": false
+    }
+  ],
+  "shipped_source_files": 10,
+  "omitted_internal_source_files": 1
+}

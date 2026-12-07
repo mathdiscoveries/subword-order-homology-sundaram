@@ -19,11 +19,19 @@
       "summary": "standalone module imports normalized"
     },
     {
+      "path": "SubwordOrderHomologySundaram/fidelity.json",
+      "source_sha256": "e989f38cca1f0f90192bfe70b478ae96e41a6db02377aa1d88131516f158915b",
+      "source_lines": 508,
+      "reader_sha256": "d0ccd60cf7ee259a5c221ba94779caf5935705c156ac9e4f203e191f269d81b7",
+      "reader_lines": 450,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
       "path": "SubwordOrderHomologySundaram/receipt.json",
-      "source_sha256": "a6e7e690aafa263eb19591b76959689d1cdd6af7aa1df210efa63b66414a9711",
-      "source_lines": 4447,
-      "reader_sha256": "34e66657fdbf3f3ea8039cb75c76396a04f2cf3583c74a1a670c80be5cc0287c",
-      "reader_lines": 3884,
+      "source_sha256": "8bbe104854fdf30820a4753bcd454d0502e8134b6b58cb3ad6e4b3f00ee1f2a4",
+      "source_lines": 4481,
+      "reader_sha256": "ceeddafa0b2260e4b20924df99d81917e203fc05502f74da6ee947c483677e60",
+      "reader_lines": 3914,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     }
   ]
