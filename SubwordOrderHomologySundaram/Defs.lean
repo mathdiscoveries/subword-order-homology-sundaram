@@ -9,9 +9,10 @@ module
 /-!
 # Core Definitions for `SubwordOrderHomologySundaram`
 
-Exact mirror of the Trusted Definition Surface in `SubwordOrderHomologySundaram.Spec`,
-ensuring kernel-`Expr` identity under pure-kernel verification and Palomar Comparator.
-Zero Mathlib imports, zero `Nat` subtraction, zero `Nat` division, zero `by` blocks.
+Mirrors the pure-core definitions stated in `Challenge.lean` so that `Solution.lean`
+matches `Challenge.lean` definitionally under Palomar Comparator. Zero Mathlib imports,
+zero `Nat` division, zero `by` blocks; natural-number subtractions (`nonzeroRunsAux`,
+`relDes`) are guarded against truncation on their effective domain.
 -/
 
 @[expose] public section

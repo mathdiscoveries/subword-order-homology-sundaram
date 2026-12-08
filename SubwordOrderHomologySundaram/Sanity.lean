@@ -10,15 +10,16 @@ module
 public import SubwordOrderHomologySundaram
 
 /-!
-# Definition Sanity and Non-Vacuity Witnesses for `SubwordOrderHomologySundaram.Spec`
+# Definition Sanity and Non-Vacuity Witnesses for `SubwordOrderHomologySundaram`
 
-Every test is a named `theorem` referencing the frozen `SubwordOrderHomologySundaram.Spec`
-definitions and proved using only Lean's standard axioms (zero `sorry`, zero
-`native_decide`).
+Every test is a named `theorem` referencing the public `SubwordOrderHomologySundaram`
+definitions (matching `Challenge.lean`) and proved using only Lean's standard axioms
+(zero `sorry`, zero `native_decide`).
 
-* Exact kernel-bound non-vacuity witnesses for all 19 theorems in the specification.
-* Affirmative and negative definition calibration tests for every definition on the
-  Trusted Definition Surface of the specification.
+* 35 named non-vacuity witnesses (`*_nonvacuous`) covering the 35 formalized library claims
+  (including all 29 theorems compared in `Challenge.lean`).
+* 142 affirmative and negative definition calibration and helper tests exercising the core
+  definitions (177 named sanity theorems total; checked separately from `Verify.lean`).
 -/
 
 @[expose] public section

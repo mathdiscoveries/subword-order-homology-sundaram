@@ -11,14 +11,15 @@ public import SubwordOrderHomologySundaram
 /-!
 # Axiom Verification Audit for `SubwordOrderHomologySundaram`
 
-Prints the Lean 4 kernel axioms used by 100% of public `theorem` and `lemma`
-declarations across all modules of `SubwordOrderHomologySundaram`. Every
-declaration must depend ONLY on Lean standard axioms (`propext`,
+Prints the Lean 4 kernel axioms used by all 184 public `theorem` and `lemma`
+declarations across the 6 root-imported library modules of `SubwordOrderHomologySundaram`
+(excluding the separate `Sanity.lean` module and non-theorem definitions). Every
+queried theorem must depend ONLY on Lean standard axioms (`propext`,
 `Classical.choice`, `Quot.sound`) — zero `sorryAx`, zero `Lean.ofReduceBool`,
 zero `Lean.trustCompiler`, and zero custom axioms.
 -/
 
--- SubwordCount.lean (31 public declarations)
+-- SubwordCount.lean (31 public theorems)
 #print axioms SubwordOrderHomologySundaram.choose_gt
 #print axioms SubwordOrderHomologySundaram.choose_self
 #print axioms SubwordOrderHomologySundaram.signPow_mul_self
@@ -51,7 +52,7 @@ zero `Lean.trustCompiler`, and zero custom axioms.
 #print axioms SubwordOrderHomologySundaram.isSubword_iff_sublist
 #print axioms SubwordOrderHomologySundaram.sundaram_thm25_subword_count
 
--- TheoremA.lean (51 public declarations)
+-- TheoremA.lean (51 public theorems)
 #print axioms SubwordOrderHomologySundaram.nodup_map_inj_on
 #print axioms SubwordOrderHomologySundaram.flatMap_congr_left
 #print axioms SubwordOrderHomologySundaram.flatMap_flatMap_eq
@@ -104,7 +105,7 @@ zero `Lean.trustCompiler`, and zero custom axioms.
 #print axioms SubwordOrderHomologySundaram.betaEval_eq_sumNat
 #print axioms SubwordOrderHomologySundaram.theorem_A_eval
 
--- TheoremBC.lean (66 public declarations)
+-- TheoremBC.lean (66 public theorems)
 #print axioms SubwordOrderHomologySundaram.CommRingData.right_distrib
 #print axioms SubwordOrderHomologySundaram.CommRingData.add_right_neg
 #print axioms SubwordOrderHomologySundaram.CommRingData.add_left_cancel
@@ -172,7 +173,7 @@ zero `Lean.trustCompiler`, and zero custom axioms.
 #print axioms SubwordOrderHomologySundaram.fixed_injective_tuples_card
 #print axioms SubwordOrderHomologySundaram.refutation_E_hn_coeff_nonzero
 
--- SupportAndExamples.lean (10 public declarations)
+-- SupportAndExamples.lean (10 public theorems)
 #print axioms SubwordOrderHomologySundaram.mem_le_maxList
 #print axioms SubwordOrderHomologySundaram.isStrictlyIncreasing_maxList
 #print axioms SubwordOrderHomologySundaram.isRankSet_maxList
@@ -184,7 +185,7 @@ zero `Lean.trustCompiler`, and zero custom axioms.
 #print axioms SubwordOrderHomologySundaram.sanity_betaCoeff_1_3_2
 #print axioms SubwordOrderHomologySundaram.sanity_countDescentSeqs_3_1_3_2
 
--- BoundaryAndIntervals.lean (16 public declarations)
+-- BoundaryAndIntervals.lean (17 public theorems)
 #print axioms SubwordOrderHomologySundaram.choose_mul_choose_eq
 #print axioms SubwordOrderHomologySundaram.choose_mul_succ_eq
 #print axioms SubwordOrderHomologySundaram.lemma_D_lowest_coeff
@@ -203,7 +204,7 @@ zero `Lean.trustCompiler`, and zero custom axioms.
 #print axioms SubwordOrderHomologySundaram.stanley_full_ranks
 #print axioms SubwordOrderHomologySundaram.table30_aCoeff_exact_values
 
--- ZeroSetsAndAlternating.lean (9 public declarations)
+-- ZeroSetsAndAlternating.lean (9 public theorems)
 #print axioms SubwordOrderHomologySundaram.theorem_F_zero_set_coeff
 #print axioms SubwordOrderHomologySundaram.theorem_F_zero_set_expansion
 #print axioms SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence

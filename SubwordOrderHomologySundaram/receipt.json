@@ -370,9 +370,7 @@
       "SubwordOrderHomologySundaram.zeroSetRunWeight (SubwordOrderHomologySundaram.Defs)",
       "SubwordOrderHomologySundaram.zeroSetWeight (SubwordOrderHomologySundaram.Defs)"
     ],
-    "custom_definition_count": 145,
-    "spec_comparator_checked": 167,
-    "spec_mismatches": []
+    "custom_definition_count": 145
   },
   "kernel_fidelity": {
     "ok": true,
@@ -2695,27 +2693,27 @@
   "target": "SubwordOrderHomologySundaram",
   "sanity_file": "SubwordOrderHomologySundaram/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "9daaf6e6ad449b4415adffafd5acf85ebc17a818a078c74f2d59dc98856fd664",
+  "sources_sha256": "759af5704dbfc2bd5ee5d9d497f4679d825b8d96936777e0b08330309e9da4bc",
   "per_file_sha256": {
     "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
     "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
-    "SubwordOrderHomologySundaram/Defs.lean": "ab19a47cd5b675e1814b9d75437616e83991126fdd2fb4339188d937935ff80d",
-    "SubwordOrderHomologySundaram/Sanity.lean": "99f66982f7c6850f164062de5a22eb56dc8535f365ee27dc400daa2de3277953",
+    "SubwordOrderHomologySundaram/Defs.lean": "c7973f98225a1d5c9cf0acb1d96439bb959afa3125a6a2ec540a7001304ccb37",
+    "SubwordOrderHomologySundaram/Sanity.lean": "8f1b8e641332956e04b03a4a02a483d03d08951d2df5ddd95afe48bf7301e5a4",
     "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
     "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
-    "SubwordOrderHomologySundaram/TheoremA.lean": "81fcbac2a04603312e50728eab96752d0d431c1e028325e4f7c45caede47a652",
+    "SubwordOrderHomologySundaram/TheoremA.lean": "da654fc0bba10451fbb8cd58cd1c92692771ec5f4833bb111dfd0c93513ee767",
     "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
-    "SubwordOrderHomologySundaram/Verify.lean": "e03afcecd2d3f4bec6f5d398ff92928895f3d4859646dcd82c2e99beed577e8c",
+    "SubwordOrderHomologySundaram/Verify.lean": "1b64a1b160118d46285b11155b62dd7a13b53abbea8ff316b8c4d14ca909f8d2",
     "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1"
   },
   "inputs_sha256": {
-    "SubwordOrderHomologySundaram/Verify.lean": "e03afcecd2d3f4bec6f5d398ff92928895f3d4859646dcd82c2e99beed577e8c",
+    "SubwordOrderHomologySundaram/Verify.lean": "1b64a1b160118d46285b11155b62dd7a13b53abbea8ff316b8c4d14ca909f8d2",
     "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
     "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
-    "SubwordOrderHomologySundaram/Defs.lean": "ab19a47cd5b675e1814b9d75437616e83991126fdd2fb4339188d937935ff80d",
+    "SubwordOrderHomologySundaram/Defs.lean": "c7973f98225a1d5c9cf0acb1d96439bb959afa3125a6a2ec540a7001304ccb37",
     "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
     "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
-    "SubwordOrderHomologySundaram/TheoremA.lean": "81fcbac2a04603312e50728eab96752d0d431c1e028325e4f7c45caede47a652",
+    "SubwordOrderHomologySundaram/TheoremA.lean": "da654fc0bba10451fbb8cd58cd1c92692771ec5f4833bb111dfd0c93513ee767",
     "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
     "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -3229,7 +3227,7 @@
       "unclosed_string": false
     },
     "SubwordOrderHomologySundaram/Sanity.lean": {
-      "code_sha256": "d41ee17bae5bd60b2a440570ac300468fa8e3626fcafc5b1a58fbbbf67613a2c",
+      "code_sha256": "5f747df64a29576825564549d0a4b6c01edae2f23e57fde89d33b61a44a6503a",
       "code_lines": 302,
       "doc_slots": [
         [
@@ -3725,7 +3723,6 @@
     "ok": true,
     "file": "Sanity.lean",
     "theorems": [
-      "SubwordOrderHomologySundaramSanity.rankSet_1_3",
       "SubwordOrderHomologySundaramSanity.isSubword_iff_sublist_nonvacuous",
       "SubwordOrderHomologySundaramSanity.sundaram_thm25_subword_count_nonvacuous",
       "SubwordOrderHomologySundaramSanity.theorem_A_coeff_nonvacuous",
@@ -3833,7 +3830,6 @@
       "SubwordOrderHomologySundaramSanity.sanity_fixedInjectiveTupleCount_neg",
       "SubwordOrderHomologySundaramSanity.sanity_rangeWithout_pos",
       "SubwordOrderHomologySundaramSanity.sanity_rangeWithout_neg",
-      "SubwordOrderHomologySundaramSanity.nonconsec_1_3",
       "SubwordOrderHomologySundaramSanity.lemma_D_lowest_coeff_nonvacuous",
       "SubwordOrderHomologySundaramSanity.lemma_D_lowest_nonconsec_nonvacuous",
       "SubwordOrderHomologySundaramSanity.shifted_nonzero_block_count_nonvacuous",
@@ -3906,7 +3902,7 @@
       "SubwordOrderHomologySundaramSanity.sanity_sumAntiDiag_neg"
     ],
     "nonvacuous_witnesses": 33,
-    "positive_tests": 75,
+    "positive_tests": 73,
     "negative_tests": 71,
     "errors": []
   },

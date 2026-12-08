@@ -15,8 +15,9 @@ public import SubwordOrderHomologySundaram.SubwordCount
 Proves unconditionally in pure core Lean 4:
 * **Lemma A1** (`lemma_A1_single_run`): single-run blocks with no internal descent are
   counted by `NCoeff a b d` via bijection with `d`-subsets of `{1, ..., b}`.
-* **Lemma A2** (`lemma_A2_des_subset`): summing `x^{nz(c)}` over `c ∈ C_k` with
-  `Des(c) ⊆ S` equals `α(S)(x)`.
+* **Lemma A2** (`lemma_A2_sum_sublists`): for each degree `d`, summing
+  `countDescentSeqs k U d` over sublists `U` of `S` equals `alphaCoeff S d`
+  (the coefficient-level descent-subset identity).
 * **Boolean Möbius inversion** (`mobius_inversion_sublists`) on `sublists T`.
 * **Theorem A** (`theorem_A_coeff`, `theorem_A_nonneg`, `theorem_A_eval`,
   `theorem_A_k_independent`).

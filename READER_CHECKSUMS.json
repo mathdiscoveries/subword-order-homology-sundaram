@@ -6,7 +6,7 @@
       "path": "README.md",
       "source_sha256": "be3e946bcc8e8f57ec207873d43121f576dd96b66e4c39402e5c471c121ded29",
       "source_lines": 38,
-      "reader_sha256": "6aa3aa86b5518cea527078f1e1de6b3eb4023096d4069cb35c7bea6e2fc860e2",
+      "reader_sha256": "be6b282cd0955971367b678358ce76c70c7f67c9afc7a85ec783918a7eafb0e3",
       "reader_lines": 40,
       "summary": "reader checksum note added"
     },
@@ -14,25 +14,25 @@
       "path": "SubwordOrderHomologySundaram/Sanity.lean",
       "source_sha256": "99f66982f7c6850f164062de5a22eb56dc8535f365ee27dc400daa2de3277953",
       "source_lines": 465,
-      "reader_sha256": "e99755f81a77e4a202e97cb83843533f9d73ba919659e18c01da558d9120b1b0",
-      "reader_lines": 465,
-      "summary": "standalone module imports normalized"
+      "reader_sha256": "8f1b8e641332956e04b03a4a02a483d03d08951d2df5ddd95afe48bf7301e5a4",
+      "reader_lines": 466,
+      "summary": "standalone module imports and module docstring normalized"
     },
     {
       "path": "SubwordOrderHomologySundaram/fidelity.json",
       "source_sha256": "e989f38cca1f0f90192bfe70b478ae96e41a6db02377aa1d88131516f158915b",
       "source_lines": 508,
-      "reader_sha256": "d0ccd60cf7ee259a5c221ba94779caf5935705c156ac9e4f203e191f269d81b7",
+      "reader_sha256": "36191b8e8ecd64d5746033774881b54e380a031ef9f53131325e7823d040a28b",
       "reader_lines": 450,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "summary": "standalone reader metadata export; spec_module and shipped source digests updated"
     },
     {
       "path": "SubwordOrderHomologySundaram/receipt.json",
       "source_sha256": "8bbe104854fdf30820a4753bcd454d0502e8134b6b58cb3ad6e4b3f00ee1f2a4",
       "source_lines": 4481,
-      "reader_sha256": "ceeddafa0b2260e4b20924df99d81917e203fc05502f74da6ee947c483677e60",
-      "reader_lines": 3914,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "reader_sha256": "644a1a142b5a79c1dd96b38fc33176e4da27e0d19753bda85559bbd8505e1f78",
+      "reader_lines": 3910,
+      "summary": "standalone reader metadata export; shipped source and per-file digests updated"
     }
   ]
 }
