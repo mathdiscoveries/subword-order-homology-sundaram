@@ -103,6 +103,78 @@ sources:
     location: "https://arxiv.org/abs/2408.12865"
     relationship: background
     note: "Preprint (2026). Cited sections (Section 1 and Section 3, Proposition 3.1, Theorem 3.2, Remark 3.3, eq. (14) connecting mmp^(1,0,0,0) to right-to-left maxima on alternating permutations) read in full text from arXiv:2408.12865."
+  - title: "The Mobius function of subword order"
+    authors:
+      - "Anders Bjorner"
+    id: "Zbl 0706.06007"
+    type: paper
+    location: "https://zbmath.org/?q=an:0706.06007"
+    relationship: background
+    note: "In Invariant Theory and Tableaux, IMA Vol. Math. Appl. 19, Springer (1990), 118-124 (Zbl 0706.06007). Cited in the companion preprint as secondary background via Sundaram (2021) for dual CL-shellability of intervals of subword order and the word count (paywalled original edition; unread)."
+  - title: "On lexicographically shellable posets"
+    authors:
+      - "Anders Bjorner"
+      - "Michelle L. Wachs"
+    id: "doi:10.1090/S0002-9947-1983-0690055-6"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-1983-0690055-6"
+    relationship: background
+    note: "Trans. Amer. Math. Soc. 277 (1983), 323-341. Cited in the companion preprint as secondary background via Wachs (2007) for rank selection preserving CL-shellability (original publisher PDF unavailable; unread)."
+  - title: "Generating functions for certain types of permutations"
+    authors:
+      - "Leonard Carlitz"
+      - "Richard Scoville"
+    id: "doi:10.1016/0097-3165(75)90038-2"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(75)90038-2"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 18(3) (1975), 262-275. Cited in the companion preprint as secondary historical background via Han, Kitaev, and Zhang (2026) for the generating function (sec t)^q on even down-up alternating permutations (paywalled original edition; unread)."
+  - title: "Some aspects of groups acting on finite posets"
+    authors:
+      - "Richard P. Stanley"
+    id: "doi:10.1016/0097-3165(82)90017-6"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(82)90017-6"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 32 (1982), 132-161. Cited in the companion preprint as secondary background via Sundaram (2021) for Stanley's rank-selected homology formula on Cohen-Macaulay posets with a group action (paywalled original edition; unread)."
+  - title: "Maximal chains of subwords and up-down sequences of permutations"
+    authors:
+      - "Gerard Viennot"
+    id: "doi:10.1016/0097-3165(83)90035-3"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(83)90035-3"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 34 (1983), 1-14 (Zbl 0518.05006). Cited in the companion preprint as secondary background via Gnedin-Olshanski (2006), Tarrago (2018), and Sundaram (2021) for maximal chains of subword order and up-down sequences of permutations (paywalled original edition; unread; whether it contains the descent-counting identity remains unsettled)."
+  - title: "An analogue of Young's lattice for compositions"
+    authors:
+      - "Anders Björner"
+      - "Richard P. Stanley"
+    id: "https://arxiv.org/abs/math/0508043"
+    type: paper
+    location: "arXiv:math/0508043 (2005)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Composition-poset rank-selection shellability (n = 2 analogue) logged in the companion prior-work search."
+  - title: "Three proofs of an identity involving Stirling numbers of the second kind"
+    authors:
+      - "Yunlong Du (杜云龙)"
+    id: "https://doi.org/10.12677/aam.2025.141009"
+    type: paper
+    location: "Advances in Applied Mathematics 14 (2025), 141009 (https://doi.org/10.12677/aam.2025.141009)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Cites Sundaram (2021) on Stirling-number identity (24); logged in the companion prior-work search."
+  - title: "Complexes of pattern-avoiding injective words"
+    authors:
+      - "Sergi Elizalde"
+      - "Phil Hanlon"
+      - "Patricia Hersh"
+    id: "https://arxiv.org/abs/2610.07303"
+    type: paper
+    location: "arXiv:2610.07303 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Complexes of pattern-avoiding injective words logged in the companion prior-work search."
 
 related_formalizations: []
 
