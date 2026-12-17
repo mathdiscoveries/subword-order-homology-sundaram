@@ -12,11 +12,11 @@ public import SubwordOrderHomologySundaram
 # Axiom Verification Audit for `SubwordOrderHomologySundaram`
 
 Prints the Lean 4 kernel axioms used by all 184 public `theorem` and `lemma`
-declarations across the 6 root-imported library modules of `SubwordOrderHomologySundaram`
-(excluding the separate `Sanity.lean` module and non-theorem definitions). Every
-queried theorem must depend ONLY on Lean standard axioms (`propext`,
-`Classical.choice`, `Quot.sound`) — zero `sorryAx`, zero `Lean.ofReduceBool`,
-zero `Lean.trustCompiler`, and zero custom axioms.
+declarations across the six root-imported theorem-bearing modules of
+`SubwordOrderHomologySundaram` (excluding `Sanity.lean` and non-theorem
+definitions). Every queried theorem must depend ONLY on Lean standard axioms
+(`propext`, `Classical.choice`, `Quot.sound`) — zero `sorryAx`, zero
+`Lean.ofReduceBool`, zero `Lean.trustCompiler`, and zero custom axioms.
 -/
 
 -- SubwordCount.lean (31 public theorems)

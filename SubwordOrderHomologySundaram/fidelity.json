@@ -1,10 +1,9 @@
 {
   "schema_version": 2,
   "target": "SubwordOrderHomologySundaram",
-  "spec_module": "Challenge",
-  "sources_sha256": "759af5704dbfc2bd5ee5d9d497f4679d825b8d96936777e0b08330309e9da4bc",
-  "scope": "35 formalized theorem statements and 70 core definitions in the SubwordOrderHomologySundaram library, with two additional written main claims tracked separately. Three of five main claims are exact in Lean. Challenge.lean and comparator.json select 29 of the 35 formalized statements for Palomar Comparator verification.",
-  "out_of_scope_note": "The two module-theoretic main claims rely on cited external results. The written h_n Frobenius coefficient and the open log-concavity conjecture are outside Challenge.lean and outside the 37 tracked claim rows.",
+  "sources_sha256": "08e9550024b8c85f8a35add94ac28dd9090527e52d60570a909ad0746a8e825c",
+  "scope": "35 frozen theorem statements and 71 packet definitions, with two additional written main claims tracked separately. Three of five main claims are exact in Lean. The Challenge compares 29 of the 35 formal statements.",
+  "out_of_scope_note": "The two module-theoretic main claims rely on cited external results. The written h_n Frobenius coefficient and the open log-concavity conjecture are outside the Spec and outside the 37 graded rows.",
   "claims": [
     {
       "id": "thm_descent",

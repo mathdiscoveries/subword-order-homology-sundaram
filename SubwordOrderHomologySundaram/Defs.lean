@@ -9,10 +9,11 @@ module
 /-!
 # Core Definitions for `SubwordOrderHomologySundaram`
 
-Mirrors the pure-core definitions stated in `Challenge.lean` so that `Solution.lean`
-matches `Challenge.lean` definitionally under Palomar Comparator. Zero Mathlib imports,
-zero `Nat` division, zero `by` blocks; natural-number subtractions (`nonzeroRunsAux`,
-`relDes`) are guarded against truncation on their effective domain.
+Mirrors the pure-core definitions stated in `Challenge.lean` (and in the frozen statement
+specification) so that `Solution.lean` matches `Challenge.lean` definitionally under Palomar
+Comparator. Zero Mathlib imports, zero `Nat` division, zero `by` blocks; natural-number
+subtractions (`nonzeroRunsAux`, `relDes`) are guarded against truncation on their effective
+domain.
 -/
 
 @[expose] public section

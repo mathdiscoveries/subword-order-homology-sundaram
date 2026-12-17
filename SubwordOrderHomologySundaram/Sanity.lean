@@ -12,9 +12,9 @@ public import SubwordOrderHomologySundaram
 /-!
 # Definition Sanity and Non-Vacuity Witnesses for `SubwordOrderHomologySundaram`
 
-Every test is a named `theorem` referencing the public `SubwordOrderHomologySundaram`
-definitions (matching `Challenge.lean`) and proved using only Lean's standard axioms
-(zero `sorry`, zero `native_decide`).
+Every test is a named `theorem` referencing the `SubwordOrderHomologySundaram` pure-core
+definitions (the same definitions stated in `Challenge.lean`) and proved using only Lean's
+standard axioms (zero `sorry`, zero `native_decide`).
 
 * 35 named non-vacuity witnesses (`*_nonvacuous`) covering the 35 formalized library claims
   (including all 29 theorems compared in `Challenge.lean`).
@@ -53,7 +53,7 @@ private theorem rankSet_1_3 : IsRankSet 3 [1, 3] := by
   simp only [List.mem_cons, List.not_mem_nil, or_false] at ht
   rcases ht with rfl | rfl <;> decide
 
-/-! ### Non-Vacuity Witnesses for All 19 Specification Theorems -/
+/-! ### Non-Vacuity Witnesses for All 35 Formalized Claims -/
 
 theorem isSubword_iff_sublist_nonvacuous :
     ∃ (m : Nat), ∃ (_u : List (Fin m)), ∃ (_w : List (Fin m)), True :=
