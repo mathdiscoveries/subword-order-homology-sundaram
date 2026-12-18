@@ -9,14 +9,14 @@
     "schema_version": 2,
     "strict": true,
     "kernel_bound": true,
-    "total_claims": 37,
+    "total_claims": 39,
     "exact_lean_claims": 35,
-    "lean_coverage_pct": 94.6,
+    "lean_coverage_pct": 89.7,
     "counts_by_fidelity": {
       "exact": 35,
       "weaker": 0,
       "different": 0,
-      "unformalized": 2
+      "unformalized": 4
     },
     "errors": [],
     "unformalized_claims": [
@@ -24,25 +24,37 @@
         "claim_id": "thm_conj11",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "The step [H(T)]=β(T)([V]) in R(S_n) uses Björner’s dual CL-shellability of subword intervals (Sundaram, Theorem 2.6), Björner–Wachs on rank selection preserving CL-shellability (Wachs, Theorem 3.4.1), Sundaram’s Proposition 5.1 and Theorem 5.2, equations (12)–(13), for maximal-chain modules, and Stanley’s equivariant rank-selection formula (Sundaram, Theorem 5.2, equation (14)). Equality of complex characters gives the isomorphism of genuine modules. These specialized topological and representation-theoretic identifications enter in writing."
+        "outside_lean_barrier": "Identifying the class of rank-selected homology H(T) with β(T)([V]) requires the cited CL-shellability and rank-selection theorems, Sundaram’s maximal-chain module calculation and Stanley’s equivariant homology formula. The ring evaluation alone supplies no such identification or module isomorphism."
       },
       {
         "claim_id": "thm_conj12",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "The character of H(T) uses the preceding shellability and equivariant maximal-chain results through thm_conj11. The module conclusion uses determination of complex representations by characters and the Young permutation module characteristic h₁^d h_(n−d) for the stabilizer S₁^d × S_(n−d), with support cited to Sundaram, Theorem 7.3 and the convention h₀=1. The alternative genuineness argument invokes Sundaram’s Theorem 7.7 and Lemma 7.9(3). The integer identity, fixed-tuple counts and nonnegativity used in the main argument are already formalized."
+        "outside_lean_barrier": "The truncated integer identity needs the homology identification of Theorem 2, the passage from complex characters to modules, the Young permutation module characteristic and Sundaram’s Theorem 7.3 for support on T₂(n). The packet establishes the arithmetic and tuple counts only."
+      },
+      {
+        "claim_id": "prop_hnfrob",
+        "fidelity": "unformalized",
+        "outside_lean_class": "external_literature_not_in_mathlib",
+        "outside_lean_barrier": "Extracting the h_n coefficient and identifying H({1}) with V require the module argument and the Frobenius characteristic h₁h_{n−1} − h_n of V. The nonzero integer evaluation in Proposition 20 does not express a symmetric-function coefficient."
+      },
+      {
+        "claim_id": "conj_logconcave",
+        "fidelity": "unformalized",
+        "outside_lean_class": "registered_open_problem",
+        "outside_lean_barrier": "Conjecture 24 remains open in the ledger and README.md. Nonnegativity and interval support do not compare the square of each coefficient with the product of its two neighbours for arbitrary finite nonempty T."
       }
     ]
   },
   "target": "SubwordOrderHomologySundaram",
   "sanity_file": "SubwordOrderHomologySundaram/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "08e9550024b8c85f8a35add94ac28dd9090527e52d60570a909ad0746a8e825c",
+  "sources_sha256": "660cba6ca79626f61459386ddb53d3ebef7caa90c646b100fa7de1888cb035dc",
   "per_file_sha256": {
     "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
     "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
     "SubwordOrderHomologySundaram/Defs.lean": "e8bb6443dac0614db052665d0b38c4b907942754c0d5c95a1b3cb2cfeecbcb86",
-    "SubwordOrderHomologySundaram/Sanity.lean": "5c02a240244012b1a4d08385ba4443cbf785ab378a50d0379ed2865980f8a0a7",
+    "SubwordOrderHomologySundaram/Sanity.lean": "19dcf71074954cf72624c2eddff9b179d2ea640a592fcaeaf0d8db0201b1ad74",
     "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
     "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
     "SubwordOrderHomologySundaram/TheoremA.lean": "da654fc0bba10451fbb8cd58cd1c92692771ec5f4833bb111dfd0c93513ee767",
@@ -1067,7 +1079,6 @@
     "ok": true,
     "file": "Sanity.lean",
     "theorems": [
-      "SubwordOrderHomologySundaramSanity.rankSet_1_3",
       "SubwordOrderHomologySundaramSanity.isSubword_iff_sublist_nonvacuous",
       "SubwordOrderHomologySundaramSanity.sundaram_thm25_subword_count_nonvacuous",
       "SubwordOrderHomologySundaramSanity.theorem_A_coeff_nonvacuous",
@@ -1175,7 +1186,6 @@
       "SubwordOrderHomologySundaramSanity.sanity_fixedInjectiveTupleCount_neg",
       "SubwordOrderHomologySundaramSanity.sanity_rangeWithout_pos",
       "SubwordOrderHomologySundaramSanity.sanity_rangeWithout_neg",
-      "SubwordOrderHomologySundaramSanity.nonconsec_1_3",
       "SubwordOrderHomologySundaramSanity.lemma_D_lowest_coeff_nonvacuous",
       "SubwordOrderHomologySundaramSanity.lemma_D_lowest_nonconsec_nonvacuous",
       "SubwordOrderHomologySundaramSanity.shifted_nonzero_block_count_nonvacuous",
@@ -1248,7 +1258,7 @@
       "SubwordOrderHomologySundaramSanity.sanity_sumAntiDiag_neg"
     ],
     "nonvacuous_witnesses": 33,
-    "positive_tests": 75,
+    "positive_tests": 73,
     "negative_tests": 71,
     "errors": []
   },
@@ -3914,8 +3924,8 @@
   "omitted_internal_source_files": 1,
   "reader_copy_rewrites": {
     "SubwordOrderHomologySundaram/Sanity.lean": {
-      "source_sha256": "8918fbad1ad4e0635043312cc989316f43f9e63aed18c80818112b0f2c22b1dc",
-      "reader_sha256": "5c02a240244012b1a4d08385ba4443cbf785ab378a50d0379ed2865980f8a0a7",
+      "source_sha256": "c89e7e481a11bfe96e1b5b2f290e2a7b2f7520959942fb3564b4dff50036ca58",
+      "reader_sha256": "19dcf71074954cf72624c2eddff9b179d2ea640a592fcaeaf0d8db0201b1ad74",
       "reason": "spec-import-rewrite"
     }
   }

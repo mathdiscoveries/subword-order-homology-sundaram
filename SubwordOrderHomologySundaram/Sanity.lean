@@ -10,13 +10,13 @@ module
 public import SubwordOrderHomologySundaram
 
 /-!
-# Definition Sanity and Non-Vacuity Witnesses for `SubwordOrderHomologySundaram`
+# Definition Sanity and Hypothesis-Satisfiability Witnesses for `SubwordOrderHomologySundaram`
 
 Every test is a named `theorem` referencing the `SubwordOrderHomologySundaram` pure-core
 definitions (the same definitions stated in `Challenge.lean`) and proved using only Lean's
 standard axioms (zero `sorry`, zero `native_decide`).
 
-* 35 named non-vacuity witnesses (`*_nonvacuous`) covering the 35 formalized library claims
+* 35 named hypothesis-satisfiability witnesses (`*_nonvacuous`) covering the 35 formalized library claims
   (including all 29 theorems compared in `Challenge.lean`).
 * 142 affirmative and negative definition calibration and helper tests exercising the core
   definitions (177 named sanity theorems total; checked separately from `Verify.lean`).
@@ -53,7 +53,7 @@ private theorem rankSet_1_3 : IsRankSet 3 [1, 3] := by
   simp only [List.mem_cons, List.not_mem_nil, or_false] at ht
   rcases ht with rfl | rfl <;> decide
 
-/-! ### Non-Vacuity Witnesses for All 35 Formalized Claims -/
+/-! ### Hypothesis-Satisfiability Witnesses for All 35 Formalized Claims -/
 
 theorem isSubword_iff_sublist_nonvacuous :
     ∃ (m : Nat), ∃ (_u : List (Fin m)), ∃ (_w : List (Fin m)), True :=
@@ -299,13 +299,13 @@ theorem sanity_rangeWithout_pos : rangeWithout 4 2 = [1, 3, 4] := rfl
 theorem sanity_rangeWithout_neg : rangeWithout 4 2 ≠ [1, 2, 3] := by decide
 
 -- =============================================================================
--- Draft 2 Extensions: Non-vacuity witnesses and definition calibration tests
+-- Draft 2 Extensions: Hypothesis-satisfiability witnesses and definition calibration tests
 -- =============================================================================
 
 private theorem nonconsec_1_3 : IsNonConsecutive [1, 3] :=
   ⟨by decide, trivial⟩
 
--- Non-vacuity witnesses for all 16 new Draft 2 specification theorems (zero sorryAx)
+-- Hypothesis-satisfiability witnesses for all 16 new Draft 2 specification theorems (zero sorryAx)
 theorem lemma_D_lowest_coeff_nonvacuous :
     ∃ (k : Nat), ∃ (T : List Nat), ∃ (_ : IsRankSet k T), True :=
   ⟨3, [1, 3], rankSet_1_3, trivial⟩
