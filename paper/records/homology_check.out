@@ -1,0 +1,85 @@
+The one cycle of n = 2, T = {1, 2}, as signed links (lower, upper):
+  +1  a < ab
+  -1  b < ab
+  -1  a < ba
+  +1  b < ba
+trace of the swap on it: 1
+
+n = 2  T = {1, 2}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 1}
+  all in dimension |T| - 1 = 1: True;  Betti 1;  beta(T)(n - 1) = 1;  equal: True
+  trace by number of fixed letters f: {2: 1, 0: 1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {1, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 5}
+  all in dimension |T| - 1 = 1: True;  Betti 5;  beta(T)(n - 1) = 5;  equal: True
+  trace by number of fixed letters f: {2: 5, 0: 1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 3  T = {1, 2}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 4}
+  all in dimension |T| - 1 = 1: True;  Betti 4;  beta(T)(n - 1) = 4;  equal: True
+  trace by number of fixed letters f: {3: 4, 1: 0, 0: 1}
+  permutations tested 6, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {2, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 5}
+  all in dimension |T| - 1 = 1: True;  Betti 5;  beta(T)(n - 1) = 5;  equal: True
+  trace by number of fixed letters f: {2: 5, 0: 1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {2, 4}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 25}
+  all in dimension |T| - 1 = 1: True;  Betti 25;  beta(T)(n - 1) = 25;  equal: True
+  trace by number of fixed letters f: {2: 25, 0: 1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {1, 2, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 1}
+  all in dimension |T| - 1 = 2: True;  Betti 1;  beta(T)(n - 1) = 1;  equal: True
+  trace by number of fixed letters f: {2: 1, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {1, 3, 4}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 11}
+  all in dimension |T| - 1 = 2: True;  Betti 11;  beta(T)(n - 1) = 11;  equal: True
+  trace by number of fixed letters f: {2: 11, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 2  T = {1, 2, 4}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 7}
+  all in dimension |T| - 1 = 2: True;  Betti 7;  beta(T)(n - 1) = 7;  equal: True
+  trace by number of fixed letters f: {2: 7, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 3  T = {1, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 28}
+  all in dimension |T| - 1 = 1: True;  Betti 28;  beta(T)(n - 1) = 28;  equal: True
+  trace by number of fixed letters f: {3: 28, 1: 0, 0: 1}
+  permutations tested 6, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 3  T = {2, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 28}
+  all in dimension |T| - 1 = 1: True;  Betti 28;  beta(T)(n - 1) = 28;  equal: True
+  trace by number of fixed letters f: {3: 28, 1: 0, 0: 1}
+  permutations tested 6, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 3  T = {1, 2, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 8}
+  all in dimension |T| - 1 = 2: True;  Betti 8;  beta(T)(n - 1) = 8;  equal: True
+  trace by number of fixed letters f: {3: 8, 1: 0, 0: -1}
+  permutations tested 6, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.1 s)
+n = 4  T = {1, 2}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 9}
+  all in dimension |T| - 1 = 1: True;  Betti 9;  beta(T)(n - 1) = 9;  equal: True
+  trace by number of fixed letters f: {4: 9, 2: 1, 1: 0, 0: 1}
+  permutations tested 24, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.0 s)
+n = 4  T = {1, 3}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 81}
+  all in dimension |T| - 1 = 1: True;  Betti 81;  beta(T)(n - 1) = 81;  equal: True
+  trace by number of fixed letters f: {4: 81, 2: 5, 1: 0, 0: 1}
+  permutations tested 24, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.2 s)
+n = 2  T = {1, 2, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 21}
+  all in dimension |T| - 1 = 2: True;  Betti 21;  beta(T)(n - 1) = 21;  equal: True
+  trace by number of fixed letters f: {2: 21, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.1 s)
+n = 2  T = {1, 3, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 61}
+  all in dimension |T| - 1 = 2: True;  Betti 61;  beta(T)(n - 1) = 61;  equal: True
+  trace by number of fixed letters f: {2: 61, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.3 s)
+n = 2  T = {1, 4, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 41}
+  all in dimension |T| - 1 = 2: True;  Betti 41;  beta(T)(n - 1) = 41;  equal: True
+  trace by number of fixed letters f: {2: 41, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.2 s)
+n = 2  T = {2, 3, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 51}
+  all in dimension |T| - 1 = 2: True;  Betti 51;  beta(T)(n - 1) = 51;  equal: True
+  trace by number of fixed letters f: {2: 51, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.2 s)
+n = 2  T = {2, 4, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 71}
+  all in dimension |T| - 1 = 2: True;  Betti 71;  beta(T)(n - 1) = 71;  equal: True
+  trace by number of fixed letters f: {2: 71, 0: -1}
+  permutations tested 2, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (0.2 s)
+n = 3  T = {1, 3, 5}: reduced Betti numbers by dimension {-1: 0, 0: 0, 1: 0, 2: 1112}
+  all in dimension |T| - 1 = 2: True;  Betti 1112;  beta(T)(n - 1) = 1112;  equal: True
+  trace by number of fixed letters f: {3: 1112, 1: 0, 0: -1}
+  permutations tested 6, disagreeing with beta(T)(f - 1), the sum over c or Statement C: 0  (24.6 s)
+
+cases 19, permutations tested in all 102, all passed: True

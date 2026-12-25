@@ -1,0 +1,2429 @@
+{
+  "schema_version": 2,
+  "paper_title": "Resolution of Sundaram's Subword-Order Rank-Selected Homology Conjectures 1.1 and 1.2 via a Descent-Counting Polynomial Identity",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "SubwordOrderHomologySundaram",
+    "root_module": "SubwordOrderHomologySundaram",
+    "verify_file": "SubwordOrderHomologySundaram/Verify.lean",
+    "axioms_out": "SubwordOrderHomologySundaram/axioms.out",
+    "receipt_json": "SubwordOrderHomologySundaram/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": true,
+    "closure_hashes": {
+      "SubwordOrderHomologySundaram.lean": "7c3ee8f167cfc7f80a2017a414bbd7babab6d580b807a74df1058ec2245ec2f3",
+      "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": "903cf4c5f852ad06df56474bf27bff1197265c9ea3eb0b65a0b439d98a2b292a",
+      "SubwordOrderHomologySundaram/Defs.lean": "e8bb6443dac0614db052665d0b38c4b907942754c0d5c95a1b3cb2cfeecbcb86",
+      "SubwordOrderHomologySundaram/SubwordCount.lean": "f43648cd3f83a55a334cc2f4e9965b40b67f23ef92e2061c5f30dfa5e7770e4b",
+      "SubwordOrderHomologySundaram/SupportAndExamples.lean": "7704765eb8b36e8c24df92613e0adec470b61c6ca10fa037ddcf0342953ce2a4",
+      "SubwordOrderHomologySundaram/TheoremA.lean": "da654fc0bba10451fbb8cd58cd1c92692771ec5f4833bb111dfd0c93513ee767",
+      "SubwordOrderHomologySundaram/TheoremBC.lean": "adbf3d65d41ad238f6805f70e89217b38eddd53583c2c116d10d35ba20dd5a49",
+      "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": "2944cb9df031d53557af752b1b571ed4543ae0883ecdd95b596fa4e4bba1cfc1"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "2c5df8116749e6a356ffe1e3d152a0127b4316c7610bd48d03f61a02f8fceae6",
+      "lakefile_stanzas": "9677d6ff3702c5ae17c5dd41b22b8054b8d8fb39a54a75e0d4f76936d29fb4e8"
+    },
+    "closure_code_signatures": {
+      "SubwordOrderHomologySundaram.lean": {
+        "code_sha256": "eb982e218c3786d4f756b39e6cc0ae72146d1d06a3af6ae08695c00f333c6e05",
+        "code_lines": 8,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/BoundaryAndIntervals.lean": {
+        "code_sha256": "8babb956f90db1dcdf61ef78eff378a844875d35c9f7c6163150062dca6649af",
+        "code_lines": 2290,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            107,
+            false,
+            "mod_doc"
+          ],
+          [
+            581,
+            false,
+            "decl_doc"
+          ],
+          [
+            604,
+            false,
+            "decl_doc"
+          ],
+          [
+            638,
+            false,
+            "mod_doc"
+          ],
+          [
+            721,
+            false,
+            "decl_doc"
+          ],
+          [
+            773,
+            false,
+            "decl_doc"
+          ],
+          [
+            779,
+            false,
+            "decl_doc"
+          ],
+          [
+            847,
+            false,
+            "decl_doc"
+          ],
+          [
+            945,
+            false,
+            "decl_doc"
+          ],
+          [
+            990,
+            false,
+            "decl_doc"
+          ],
+          [
+            1080,
+            false,
+            "decl_doc"
+          ],
+          [
+            1170,
+            false,
+            "decl_doc"
+          ],
+          [
+            1192,
+            false,
+            "decl_doc"
+          ],
+          [
+            1523,
+            false,
+            "decl_doc"
+          ],
+          [
+            1561,
+            false,
+            "decl_doc"
+          ],
+          [
+            1649,
+            false,
+            "mod_doc"
+          ],
+          [
+            1649,
+            false,
+            "decl_doc"
+          ],
+          [
+            1897,
+            false,
+            "decl_doc"
+          ],
+          [
+            2252,
+            false,
+            "decl_doc"
+          ],
+          [
+            2275,
+            false,
+            "mod_doc"
+          ],
+          [
+            2275,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/Defs.lean": {
+        "code_sha256": "249ef96135e139b91efea159ca12e15b99220edc7e90e7ffaacb1d0dc663b138",
+        "code_lines": 236,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            3,
+            false,
+            "decl_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ],
+          [
+            49,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            55,
+            false,
+            "decl_doc"
+          ],
+          [
+            61,
+            false,
+            "decl_doc"
+          ],
+          [
+            63,
+            false,
+            "decl_doc"
+          ],
+          [
+            66,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            73,
+            false,
+            "decl_doc"
+          ],
+          [
+            75,
+            false,
+            "decl_doc"
+          ],
+          [
+            80,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            104,
+            false,
+            "decl_doc"
+          ],
+          [
+            107,
+            false,
+            "decl_doc"
+          ],
+          [
+            110,
+            false,
+            "decl_doc"
+          ],
+          [
+            113,
+            false,
+            "decl_doc"
+          ],
+          [
+            116,
+            false,
+            "decl_doc"
+          ],
+          [
+            118,
+            false,
+            "decl_doc"
+          ],
+          [
+            121,
+            false,
+            "decl_doc"
+          ],
+          [
+            123,
+            false,
+            "decl_doc"
+          ],
+          [
+            125,
+            false,
+            "decl_doc"
+          ],
+          [
+            128,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ],
+          [
+            135,
+            false,
+            "decl_doc"
+          ],
+          [
+            137,
+            false,
+            "decl_doc"
+          ],
+          [
+            142,
+            false,
+            "decl_doc"
+          ],
+          [
+            144,
+            false,
+            "decl_doc"
+          ],
+          [
+            146,
+            false,
+            "mod_doc"
+          ],
+          [
+            146,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "decl_doc"
+          ],
+          [
+            159,
+            false,
+            "decl_doc"
+          ],
+          [
+            163,
+            false,
+            "decl_doc"
+          ],
+          [
+            166,
+            false,
+            "decl_doc"
+          ],
+          [
+            172,
+            false,
+            "decl_doc"
+          ],
+          [
+            174,
+            false,
+            "decl_doc"
+          ],
+          [
+            176,
+            false,
+            "decl_doc"
+          ],
+          [
+            182,
+            false,
+            "decl_doc"
+          ],
+          [
+            187,
+            false,
+            "decl_doc"
+          ],
+          [
+            189,
+            false,
+            "decl_doc"
+          ],
+          [
+            192,
+            false,
+            "decl_doc"
+          ],
+          [
+            194,
+            false,
+            "decl_doc"
+          ],
+          [
+            199,
+            false,
+            "decl_doc"
+          ],
+          [
+            201,
+            false,
+            "decl_doc"
+          ],
+          [
+            204,
+            false,
+            "decl_doc"
+          ],
+          [
+            206,
+            false,
+            "decl_doc"
+          ],
+          [
+            208,
+            false,
+            "decl_doc"
+          ],
+          [
+            210,
+            false,
+            "decl_doc"
+          ],
+          [
+            212,
+            false,
+            "decl_doc"
+          ],
+          [
+            214,
+            false,
+            "decl_doc"
+          ],
+          [
+            219,
+            false,
+            "decl_doc"
+          ],
+          [
+            221,
+            false,
+            "decl_doc"
+          ],
+          [
+            223,
+            false,
+            "decl_doc"
+          ],
+          [
+            226,
+            false,
+            "decl_doc"
+          ],
+          [
+            229,
+            false,
+            "decl_doc"
+          ],
+          [
+            232,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/SubwordCount.lean": {
+        "code_sha256": "8f5095c346cd325fa12c81f2dfa6d3adbcadfc9371c262d3bc6c5ac93eaf1596",
+        "code_lines": 462,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            173,
+            false,
+            "mod_doc"
+          ],
+          [
+            278,
+            false,
+            "mod_doc"
+          ],
+          [
+            278,
+            false,
+            "decl_doc"
+          ],
+          [
+            424,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/SupportAndExamples.lean": {
+        "code_sha256": "1f76cef6f70da37adb93e253a39a626e23fd16d7b641817eedafdce1f9605ce6",
+        "code_lines": 1002,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            31,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            300,
+            false,
+            "decl_doc"
+          ],
+          [
+            335,
+            false,
+            "mod_doc"
+          ],
+          [
+            335,
+            false,
+            "decl_doc"
+          ],
+          [
+            340,
+            false,
+            "decl_doc"
+          ],
+          [
+            820,
+            false,
+            "decl_doc"
+          ],
+          [
+            983,
+            false,
+            "decl_doc"
+          ],
+          [
+            988,
+            false,
+            "mod_doc"
+          ],
+          [
+            988,
+            false,
+            "decl_doc"
+          ],
+          [
+            999,
+            false,
+            "mod_doc"
+          ],
+          [
+            999,
+            false,
+            "decl_doc"
+          ],
+          [
+            1000,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/TheoremA.lean": {
+        "code_sha256": "811ff78e1e6c1dbd7f9274222449a50b224ffe13169b4fa4bcd593b5b92dfd52",
+        "code_lines": 1496,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            89,
+            false,
+            "mod_doc"
+          ],
+          [
+            236,
+            false,
+            "mod_doc"
+          ],
+          [
+            416,
+            false,
+            "mod_doc"
+          ],
+          [
+            416,
+            false,
+            "decl_doc"
+          ],
+          [
+            420,
+            false,
+            "decl_doc"
+          ],
+          [
+            511,
+            false,
+            "decl_doc"
+          ],
+          [
+            729,
+            false,
+            "decl_doc"
+          ],
+          [
+            821,
+            false,
+            "mod_doc"
+          ],
+          [
+            821,
+            false,
+            "decl_doc"
+          ],
+          [
+            980,
+            false,
+            "decl_doc"
+          ],
+          [
+            1147,
+            false,
+            "decl_doc"
+          ],
+          [
+            1210,
+            false,
+            "mod_doc"
+          ],
+          [
+            1210,
+            false,
+            "decl_doc"
+          ],
+          [
+            1237,
+            false,
+            "decl_doc"
+          ],
+          [
+            1250,
+            false,
+            "decl_doc"
+          ],
+          [
+            1254,
+            false,
+            "decl_doc"
+          ],
+          [
+            1263,
+            false,
+            "mod_doc"
+          ],
+          [
+            1436,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/TheoremBC.lean": {
+        "code_sha256": "4f3b14012788adb39bdd36e7ce1503349c306ae1f3d7bc417d7ca8a0a1d15070",
+        "code_lines": 1025,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            301,
+            false,
+            "mod_doc"
+          ],
+          [
+            509,
+            false,
+            "decl_doc"
+          ],
+          [
+            525,
+            false,
+            "mod_doc"
+          ],
+          [
+            540,
+            false,
+            "decl_doc"
+          ],
+          [
+            620,
+            false,
+            "decl_doc"
+          ],
+          [
+            667,
+            false,
+            "decl_doc"
+          ],
+          [
+            695,
+            false,
+            "decl_doc"
+          ],
+          [
+            750,
+            false,
+            "decl_doc"
+          ],
+          [
+            799,
+            false,
+            "decl_doc"
+          ],
+          [
+            828,
+            false,
+            "mod_doc"
+          ],
+          [
+            910,
+            false,
+            "decl_doc"
+          ],
+          [
+            995,
+            false,
+            "mod_doc"
+          ],
+          [
+            995,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "SubwordOrderHomologySundaram/ZeroSetsAndAlternating.lean": {
+        "code_sha256": "7ac4f0b893bab04c9a2171130dcd8b5b56d1e5261811970a38cf054c854aee9c",
+        "code_lines": 2739,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            161,
+            false,
+            "decl_doc"
+          ],
+          [
+            215,
+            false,
+            "mod_doc"
+          ],
+          [
+            215,
+            false,
+            "decl_doc"
+          ],
+          [
+            318,
+            false,
+            "decl_doc"
+          ],
+          [
+            737,
+            false,
+            "decl_doc"
+          ],
+          [
+            830,
+            false,
+            "decl_doc"
+          ],
+          [
+            897,
+            false,
+            "decl_doc"
+          ],
+          [
+            966,
+            false,
+            "mod_doc"
+          ],
+          [
+            1175,
+            false,
+            "mod_doc"
+          ],
+          [
+            1191,
+            false,
+            "decl_doc"
+          ],
+          [
+            1205,
+            false,
+            "decl_doc"
+          ],
+          [
+            1239,
+            false,
+            "decl_doc"
+          ],
+          [
+            1595,
+            false,
+            "decl_doc"
+          ],
+          [
+            1680,
+            false,
+            "decl_doc"
+          ],
+          [
+            1941,
+            false,
+            "mod_doc"
+          ],
+          [
+            1941,
+            false,
+            "decl_doc"
+          ],
+          [
+            2124,
+            false,
+            "decl_doc"
+          ],
+          [
+            2632,
+            false,
+            "decl_doc"
+          ],
+          [
+            2652,
+            false,
+            "decl_doc"
+          ],
+          [
+            2670,
+            false,
+            "decl_doc"
+          ],
+          [
+            2680,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "SubwordOrderHomologySundaram.choose",
+      "role": "core",
+      "prose_ref": "Conventions (binomial coefficient)",
+      "note": "Definition choose"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.signPow",
+      "role": "core",
+      "prose_ref": "Conventions (sign (-1)^n)",
+      "note": "Definition signPow"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sumNat",
+      "role": "core",
+      "prose_ref": "Conventions (finite sum)",
+      "note": "Definition sumNat"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sumIntList",
+      "role": "core",
+      "prose_ref": "Conventions (sum over a list)",
+      "note": "Definition sumIntList"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.polyMulAux",
+      "role": "core",
+      "prose_ref": "Conventions (polynomial product)",
+      "note": "Definition polyMulAux"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.polyMul",
+      "role": "core",
+      "prose_ref": "Conventions (polynomial product)",
+      "note": "Definition polyMul"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.NCoeff",
+      "role": "core",
+      "prose_ref": "Introduction and conventions (N(a, b))",
+      "note": "Definition NCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaCoeffFrom",
+      "role": "core",
+      "prose_ref": "Introduction (alpha(S))",
+      "note": "Definition alphaCoeffFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaCoeff",
+      "role": "core",
+      "prose_ref": "Introduction (alpha(S))",
+      "note": "Definition alphaCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sublists",
+      "role": "core",
+      "prose_ref": "Introduction (subsets S of T)",
+      "note": "Definition sublists"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.betaCoeff",
+      "role": "core",
+      "prose_ref": "Introduction, display of beta (b_d(T))",
+      "note": "Definition betaCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.NEval",
+      "role": "core",
+      "prose_ref": "Conventions (N(a, b) at an integer)",
+      "note": "Definition NEval"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaEvalFrom",
+      "role": "core",
+      "prose_ref": "Conventions (alpha(S) at an integer)",
+      "note": "Definition alphaEvalFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaEval",
+      "role": "core",
+      "prose_ref": "Conventions (alpha(S) at an integer)",
+      "note": "Definition alphaEval"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.betaEval",
+      "role": "core",
+      "prose_ref": "Conventions (beta(T) at an integer)",
+      "note": "Definition betaEval"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.IsStrictlyIncreasing",
+      "role": "core",
+      "prose_ref": "Conventions (rank sets)",
+      "note": "Definition IsStrictlyIncreasing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.IsRankSet",
+      "role": "core",
+      "prose_ref": "Conventions (rank set T in [1, k])",
+      "note": "Definition IsRankSet"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.maxList",
+      "role": "core",
+      "prose_ref": "Conventions (max T)",
+      "note": "Definition maxList"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.isBoundedSeq",
+      "role": "core",
+      "prose_ref": "Introduction (C_k)",
+      "note": "Definition isBoundedSeq"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.descentsFrom",
+      "role": "core",
+      "prose_ref": "Introduction (descents)",
+      "note": "Definition descentsFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.descentSet",
+      "role": "core",
+      "prose_ref": "Introduction (Des(c))",
+      "note": "Definition descentSet"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.nzCount",
+      "role": "core",
+      "prose_ref": "Introduction (nz(c))",
+      "note": "Definition nzCount"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.allBoundedSeqs",
+      "role": "core",
+      "prose_ref": "Introduction (C_k)",
+      "note": "Definition allBoundedSeqs"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.CSeqs",
+      "role": "core",
+      "prose_ref": "Introduction (C_k)",
+      "note": "Definition CSeqs"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.countDescentSeqs",
+      "role": "core",
+      "prose_ref": "Introduction (descent counts)",
+      "note": "Definition countDescentSeqs"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.allWords",
+      "role": "core",
+      "prose_ref": "Subword order subsection (words of length b)",
+      "note": "Definition allWords"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.isSubword",
+      "role": "core",
+      "prose_ref": "Subword order subsection (greedy subword test)",
+      "note": "Definition isSubword"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.CommRingData",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (commutative ring)",
+      "note": "Definition CommRingData"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.natMulRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (natural multiples)",
+      "note": "Definition natMulRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.intMulRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (integer multiples)",
+      "note": "Definition intMulRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.powRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (powers)",
+      "note": "Definition powRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sumNatRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (finite sums in R)",
+      "note": "Definition sumNatRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sumListRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (list sums in R)",
+      "note": "Definition sumListRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.NEvalRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (N(a, b) in R)",
+      "note": "Definition NEvalRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaEvalRingFrom",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (alpha(S) in R)",
+      "note": "Definition alphaEvalRingFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.alphaEvalRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (alpha(S) in R)",
+      "note": "Definition alphaEvalRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.betaEvalRing",
+      "role": "core",
+      "prose_ref": "Ring evaluation subsection (beta(T) in R)",
+      "note": "Definition betaEvalRing"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.fallingFact",
+      "role": "core",
+      "prose_ref": "Conventions (falling factorial)",
+      "note": "Definition fallingFact"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.gCoeff",
+      "role": "core",
+      "prose_ref": "Introduction (g(m, d))",
+      "note": "Definition gCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.aCoeff",
+      "role": "core",
+      "prose_ref": "Introduction (a_d(T))",
+      "note": "Definition aCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.fixedPointCount",
+      "role": "core",
+      "prose_ref": "Character identity subsection (fixed points)",
+      "note": "Definition fixedPointCount"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.allInjectiveTuples",
+      "role": "core",
+      "prose_ref": "Character identity subsection (injective tuples)",
+      "note": "Definition allInjectiveTuples"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.fixedInjectiveTupleCount",
+      "role": "core",
+      "prose_ref": "Character identity subsection (fixed injective tuples)",
+      "note": "Definition fixedInjectiveTupleCount"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.rangeWithout",
+      "role": "supporting_index",
+      "prose_ref": "Boundary and intervals subsection ([1, k] with r removed)",
+      "note": "Definition rangeWithout"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.validLabelTuplesFrom",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (valid label tuples)",
+      "note": "Definition validLabelTuplesFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.validLabelTuples",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (valid label tuples)",
+      "note": "Definition validLabelTuples"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.IsNonConsecutive",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (non-consecutive rank sets)",
+      "note": "Definition IsNonConsecutive"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.listProd",
+      "role": "core",
+      "prose_ref": "Section 2.3 (list product)",
+      "note": "Definition listProd"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.permDescentsFrom",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix A (permutation descents)",
+      "note": "Definition permDescentsFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.permDescentSet",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix A (Des(sigma))",
+      "note": "Definition permDescentSet"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.countPermsWithDes",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix A (permutation descent counts)",
+      "note": "Definition countPermsWithDes"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.blockDescentsFrom",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (internal block descents)",
+      "note": "Definition blockDescentsFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.allPosBoundedSeqs",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (positive bounded blocks)",
+      "note": "Definition allPosBoundedSeqs"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.rankInterval",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (consecutive interval [r, r+s])",
+      "note": "Definition rankInterval"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.intervalBetaCoeff",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix A (Sundaram Thm 3.7 closed form)",
+      "note": "Definition intervalBetaCoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.range1",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B ([1, k])",
+      "note": "Definition range1"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.nonzeroRunsAux",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (maximal nonzero runs)",
+      "note": "Definition nonzeroRunsAux"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.nonzeroRuns",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (maximal nonzero runs)",
+      "note": "Definition nonzeroRuns"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.isAdmissibleZeroSet",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (admissible zero sets)",
+      "note": "Definition isAdmissibleZeroSet"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.relDes",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (relative internal descents)",
+      "note": "Definition relDes"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.zeroSetRunWeight",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (single-run weight)",
+      "note": "Definition zeroSetRunWeight"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.zeroSetWeight",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (zero-set weight product)",
+      "note": "Definition zeroSetWeight"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.oddRanks",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (odd alternating ranks)",
+      "note": "Definition oddRanks"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.evenRanks",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix B (even alternating ranks)",
+      "note": "Definition evenRanks"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.isAltFrom",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (alternating permutations)",
+      "note": "Definition isAltFrom"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.isUpDown",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (up-down permutations UD_n)",
+      "note": "Definition isUpDown"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.eulerNum",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix B (Euler zigzag number E_n)",
+      "note": "Definition eulerNum"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.mmp1000",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (quadrant statistic mmp^{(1,0,0,0)})",
+      "note": "Definition mmp1000"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.kitaevRemmelACoeff",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix B (coefficients of A_{2m}(x))",
+      "note": "Definition kitaevRemmelACoeff"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.kitaevRemmelA",
+      "role": "core",
+      "prose_ref": "Section 2.3 and Appendix B (Kitaev-Remmel polynomial A_{2m}(x))",
+      "note": "Definition kitaevRemmelA"
+    },
+    {
+      "name": "SubwordOrderHomologySundaram.sumAntiDiag",
+      "role": "supporting_index",
+      "prose_ref": "Section 2.3 and Appendix B (anti-diagonal sum without Nat.sub)",
+      "note": "Definition sumAntiDiag"
+    }
+  ],
+  "sanity_witnesses": [
+    {
+      "decl": "SubwordOrderHomologySundaram.sanity_betaCoeff_1_3_2",
+      "expected_equality": "betaCoeff [1, 3] 2 = 3",
+      "description": "Selected example: b_2({1, 3}) = 3 (direct betaCoeff evaluation)"
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.sanity_countDescentSeqs_3_1_3_2",
+      "expected_equality": "countDescentSeqs 3 [1, 3] 2 = 3",
+      "description": "Selected example: descent-sequence count for T = {1, 3}, k = 3, d = 2 is 3"
+    }
+  ],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_descent",
+      "decl": "SubwordOrderHomologySundaram.theorem_A_coeff",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_A_coeff_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_zeroset",
+      "decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_F_zero_set_expansion_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_kitaev",
+      "decl": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_eval",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_G_kitaev_remmel_eval_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_greedy",
+      "decl": "SubwordOrderHomologySundaram.isSubword_iff_sublist",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.isSubword_iff_sublist_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_count",
+      "decl": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.sundaram_thm25_subword_count_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_eval",
+      "decl": "SubwordOrderHomologySundaram.theorem_A_eval",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_A_eval_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_nonneg",
+      "decl": "SubwordOrderHomologySundaram.theorem_A_nonneg",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_A_nonneg_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_kindep",
+      "decl": "SubwordOrderHomologySundaram.theorem_A_k_independent",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_A_k_independent_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_support",
+      "decl": "SubwordOrderHomologySundaram.lemma_D_support",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_D_support_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_ring",
+      "decl": "SubwordOrderHomologySundaram.theorem_B_ring_conjecture11",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_B_ring_conjecture11_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_minusone",
+      "decl": "SubwordOrderHomologySundaram.betaEval_neg_one",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.betaEval_neg_one_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_falling",
+      "decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.pow_sub_one_eq_sum_fallingFact_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_gnonneg",
+      "decl": "SubwordOrderHomologySundaram.gCoeff_nonneg",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.gCoeff_nonneg_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_anonneg",
+      "decl": "SubwordOrderHomologySundaram.aCoeff_nonneg",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.aCoeff_nonneg_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_charid",
+      "decl": "SubwordOrderHomologySundaram.theorem_C_character_identity",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_C_character_identity_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_truncated",
+      "decl": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_C_sn_truncated_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_tuples",
+      "decl": "SubwordOrderHomologySundaram.fixed_injective_tuples_card",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.fixed_injective_tuples_card_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_hn",
+      "decl": "SubwordOrderHomologySundaram.refutation_E_hn_coeff_nonzero",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.refutation_E_hn_coeff_nonzero_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_lowest",
+      "decl": "SubwordOrderHomologySundaram.lemma_D_lowest_coeff",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_D_lowest_coeff_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_lowest_nonconsec",
+      "decl": "SubwordOrderHomologySundaram.lemma_D_lowest_nonconsec",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_D_lowest_nonconsec_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_shifted_block",
+      "decl": "SubwordOrderHomologySundaram.shifted_nonzero_block_count",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.shifted_nonzero_block_count_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_top",
+      "decl": "SubwordOrderHomologySundaram.lemma_D_top_coeff",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_D_top_coeff_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_interval",
+      "decl": "SubwordOrderHomologySundaram.sundaram_thm37_interval",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.sundaram_thm37_interval_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_fullranks",
+      "decl": "SubwordOrderHomologySundaram.stanley_full_ranks",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.stanley_full_ranks_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_missing",
+      "decl": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_P_single_missing_rank_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_duality",
+      "decl": "SubwordOrderHomologySundaram.lemma_P_symmetry",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.lemma_P_symmetry_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_zeroset_coeff",
+      "decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_F_zero_set_coeff_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_odd_coeff_rec",
+      "decl": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_G_odd_coeff_recurrence_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_odd_rec",
+      "decl": "SubwordOrderHomologySundaram.theorem_G_odd_recurrence",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_G_odd_recurrence_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_even_rec",
+      "decl": "SubwordOrderHomologySundaram.theorem_H_even_recurrence",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_H_even_recurrence_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_kitaev_coeff",
+      "decl": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_coeff",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.theorem_G_kitaev_remmel_coeff_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_odd_eval1",
+      "decl": "SubwordOrderHomologySundaram.corollary_G_odd_eval_one",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.corollary_G_odd_eval_one_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_even_eval1",
+      "decl": "SubwordOrderHomologySundaram.corollary_H_even_eval_one",
+      "applicability": "instantiable",
+      "assumptions_plain": "Only the hypotheses printed in the signature, over the definitions of the paper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "SubwordOrderHomologySundaramSanity.corollary_H_even_eval_one_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_table",
+      "decl": "SubwordOrderHomologySundaram.table30_exact_values",
+      "applicability": "unconditional",
+      "assumptions_plain": "None: closed kernel equality over the definitions of the paper (no binders or premises).",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_table_a",
+      "decl": "SubwordOrderHomologySundaram.table30_aCoeff_exact_values",
+      "applicability": "unconditional",
+      "assumptions_plain": "None: closed kernel equality over the definitions of the paper (no binders or premises).",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "SubwordOrderHomologySundaram.NEval",
+      "trap": "real_log_rpow",
+      "operand_key": "^ i",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ i in NEval raises integer x : Int to natural exponent i : Nat; no real power or logarithm occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.fallingFact",
+      "trap": "nat_sub",
+      "operand_key": "f - (d : Int)",
+      "guarded_obligation": "none: integer subtraction with explicit Nat-to-Int cast",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "fallingFact casts natural d : Nat to Int before subtracting from integer f : Int; no natural-number truncation occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
+      "trap": "nat_sub",
+      "operand_key": "(m : Int) - 1",
+      "guarded_obligation": "none: m cast to Int before subtracting 1",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Natural alphabet size m : Nat is cast to Int before subtracting 1, so m = 0 supplies -1 with no natural-number truncation."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_A_eval",
+      "trap": "real_log_rpow",
+      "operand_key": "^ nzCount",
+      "guarded_obligation": "none: an integer raised to a natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ nzCount cs is the power of an integer x : Int by a natural number nzCount cs : Nat, the monomial x^nz(c) of the paper; no real power or logarithm occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "trap": "nat_sub",
+      "operand_key": "f - 1",
+      "guarded_obligation": "none: the subtraction is in Int",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "f - 1 subtracts 1 in Int because binder f : Int is an integer; no natural-number truncation occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "trap": "real_log_rpow",
+      "operand_key": "^ m",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "(f - 1) ^ m raises integer f - 1 : Int to natural exponent m : Nat; no real power or logarithm occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_C_character_identity",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "none: the subtraction is in Int",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both occurrences of f - 1 subtract 1 in Int because the binder f : Int is an integer, as in the paper; nothing is truncated."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
+      "trap": "nat_sub",
+      "operand_key": "(f : Int) - 1",
+      "guarded_obligation": "none: f cast to Int before subtracting 1",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both occurrences cast natural fixed-point count f : Nat to Int before subtracting 1, so f = 0 supplies the integer -1 with no natural-number truncation."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
+      "trap": "nat_sub",
+      "operand_key": "(choose (r + s) r : Int) - 1",
+      "guarded_obligation": "none: choose cast to Int before subtracting 1",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "choose (r + s) r : Nat is cast to Int before subtracting 1, performing exact integer subtraction with no natural-number truncation."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.nonzeroRunsAux",
+      "trap": "nat_sub",
+      "operand_key": "- prev",
+      "guarded_obligation": "prev < k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "k - prev occurs exclusively inside the branch if prev < k, so prev < k holds strictly and the run length is positive with no underflow."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.nonzeroRunsAux",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "prev + 1 < z",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "z - prev - 1 occurs exclusively inside the branch if prev + 1 < z, so prev + 1 < z holds strictly and the gap length is positive with no underflow."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.relDes",
+      "trap": "nat_sub",
+      "operand_key": "- a",
+      "guarded_obligation": "a < t",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "t - a is mapped only over elements t retained by filter (fun t => decide (a < t && t < a + L)), so a < t holds strictly with no underflow."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.kitaevRemmelA",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (mmp1000",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ (mmp1000 sigma) raises integer x : Int to natural exponent mmp1000 sigma : Nat; no real power occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
+      "trap": "nat_sub",
+      "operand_key": "- Z.length",
+      "guarded_obligation": "Z.length <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Z is drawn from sublists (range1 k), so Z.length <= k holds for every term and k - Z.length equals the exact nonzero count with no underflow."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "trap": "nat_sub",
+      "operand_key": "- Z.length",
+      "guarded_obligation": "Z.length <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Z is drawn from sublists (range1 k), so Z.length <= k holds for every term with no underflow."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (k - Z.length)",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ (k - Z.length) raises integer x : Int to natural exponent k - Z.length : Nat; no real power occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
+      "trap": "nat_sub",
+      "operand_key": "- (2 * j + 1)",
+      "guarded_obligation": "2 * j + 1 <= d",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "d - (2 * j + 1) occurs exclusively inside the branch if 2 * j + 1 <= d, so no underflow occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_G_odd_recurrence",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (2 * j + 1)",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ (2 * j + 1) raises integer x : Int to natural exponent 2 * j + 1 : Nat; no real power occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_H_even_recurrence",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (2 * m + 2)",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ (2 * m + 2) raises integer x : Int to natural exponent 2 * m + 2 : Nat; no real power occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.theorem_H_even_recurrence",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (2 * j + 1)",
+      "guarded_obligation": "none: integer base raised to natural exponent",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "x ^ (2 * j + 1) raises integer x : Int to natural exponent 2 * j + 1 : Nat; no real power occurs."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_descent",
+      "tex_label": "thm:descent",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "b_d(T) counts the c in C_k with Des(c) = T and nz(c) = d, for every k, every rank set T in [1, k] and every d",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_A_coeff",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_conj11",
+      "tex_label": "thm:conj11",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "for every alphabet size n at least two and nonempty T, H(T) is the direct sum of b_d(T) copies of the d-th tensor power of V",
+      "tier": "written",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Written proof. Its ring identity is Lean (theorem_B_ring_conjecture11); the identification of H(T) with beta(T) evaluated at V takes Björner (dual CL-shellability), Björner–Wachs (rank selection), Stanley (rank-selected homology) and Sundaram (maximal chains) as cited inputs, not formalized.",
+      "artifact_ids": [],
+      "outside_lean_class": "external_literature_not_in_mathlib",
+      "outside_lean_barrier": "Pure-core Lean 4 proves the underlying ring identity (theorem_B_ring_conjecture11); identifying the rank-selected subword-order homology H(T) with beta(T) evaluated at V depends on published poset-topology theorems not in Mathlib (Bjorner 1990 dual CL-shellability, Bjorner-Wachs 1983 rank selection, Stanley 1982 rank-selected homology, and Sundaram 2021 maximal chains)."
+    },
+    {
+      "id": "thm_conj12",
+      "tex_label": "thm:conj12",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "for every alphabet size n >= 2, k >= 1 and nonempty rank set T in [1, k], H(T) + (-1)^|T| V is the permutation module of the sum of a_d(T) copies of M_d, d from 2 to n, with a_d(T) >= 0",
+      "tier": "written",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Written proof for n >= 2, k >= 1, and nonempty rank set T in [1, k]. Its character identity and the signs of a_d(T) are Lean (theorem_C_sn_truncated, aCoeff_nonneg, fixed_injective_tuples_card); the passage to modules uses the cited inputs of the Conjecture 1.1 theorem and the Frobenius characteristic of Young permutation modules, not formalized.",
+      "artifact_ids": [],
+      "outside_lean_class": "external_literature_not_in_mathlib",
+      "outside_lean_barrier": "Pure-core Lean 4 proves the underlying truncated S_n character identity and nonnegativity of the multiplicity coefficients (theorem_C_sn_truncated, aCoeff_nonneg, fixed_injective_tuples_card); lifting the character identity to an isomorphism of permutation modules depends on the cited poset-homology inputs of Theorem 1 and the Frobenius characteristic of Young permutation modules, which are not in Mathlib."
+    },
+    {
+      "id": "thm_zeroset",
+      "tex_label": "thm:zeroset",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "for every k >= 0, rank set T in [1, k], and integer x, beta(T)(x) equals the sum over admissible zero sets Z of x^(k - |Z|) times the product of C(a + L, L) times permutation descent counts across runs (a, L)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_expansion",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_kitaev",
+      "tex_label": "thm:kitaev",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "for every m >= 0 and integer x, beta({1, 3, ..., 2m - 1})(x) equals Kitaev and Remmel's alternating-permutation polynomial A_{2m}(x)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_eval",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_greedy",
+      "tex_label": "lem:greedy",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "the greedy subword test accepts (u, w) exactly when u is a subsequence of w",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.isSubword_iff_sublist",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_count",
+      "tex_label": "prop:count",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "the number of words of length b above a word of length a over m letters is N(a, b)(m - 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_eval",
+      "tex_label": "cor:eval",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "beta(T)(x) is the sum of x^nz(c) over c in C_k with Des(c) = T, for every integer x",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_A_eval",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_nonneg",
+      "tex_label": "cor:nonneg",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "b_d(T) is a nonnegative integer for every d",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_A_nonneg",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_kindep",
+      "tex_label": "prop:kindep",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "the descent counts do not change when k grows",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_A_k_independent",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_support",
+      "tex_label": "prop:support",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for nonempty T, b_d(T) is positive exactly when d lies between |T| and max T",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_D_support",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_ring",
+      "tex_label": "prop:ring",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "in every commutative ring R, for v in R, k >= 0 and nonempty rank set T in [1, k], beta(T)(v) is the sum of c_d(k, T) v^d over d from 1 to k, and c_d(k, T) = 0 for d < |T|",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_B_ring_conjecture11",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; holds for every commutative ring R, v in R, k >= 0, and nonempty rank set T in [1, k].",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_minusone",
+      "tex_label": "lem:minusone",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "beta(T)(-1) = (-1)^|T| for nonempty T",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.betaEval_neg_one",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_falling",
+      "tex_label": "lem:falling",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "(f - 1)^m is the sum of g(m, d) (f)_d",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_gnonneg",
+      "tex_label": "lem:gnonneg",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "g(m, d) is nonnegative for every m once d is at least two",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.gCoeff_nonneg",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_anonneg",
+      "tex_label": "cor:anonneg",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "a_d(T) is nonnegative once d is at least two",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.aCoeff_nonneg",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_charid",
+      "tex_label": "prop:charid",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every k >= 0, nonempty rank set T in [1, k] and integer f, beta(T)(f - 1) + (-1)^|T| (f - 1) is the sum of a_d(T) (f)_d over d from 2 to k + 1",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_C_character_identity",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; holds for every k >= 0, nonempty rank set T in [1, k], and integer f.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_truncated",
+      "tex_label": "cor:truncated",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every n >= 2, k >= 0, nonempty rank set T in [1, k] and natural f <= n, beta(T)(f - 1) + (-1)^|T| (f - 1) is the sum of a_d(T) (f)_d over d from 2 to n",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; holds for every n >= 2, k >= 0, nonempty rank set T in [1, k], and natural f <= n.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_tuples",
+      "tex_label": "lem:tuples",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "a map with f fixed points fixes (f)_d ordered d-tuples of distinct points",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.fixed_injective_tuples_card",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_hn",
+      "tex_label": "prop:hn",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "beta(T)(-1) is nonzero for nonempty T, and beta({1})(x) = x",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.refutation_E_hn_coeff_nonzero",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_hnfrob",
+      "tex_label": "prop:hnfrob",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "for every alphabet size n >= 2 and finite nonempty rank set T, h_n has coefficient (-1)^|T| in the Frobenius characteristic of H(T), and H({1}) = V",
+      "tier": "written",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Written proof for n >= 2 and finite nonempty rank set T from the Conjecture 1.2 module theorem and the characteristic of V; the value beta(T)(-1) is Lean (refutation_E_hn_coeff_nonzero), the symmetric function step is not formalized.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_lowest",
+      "tex_label": "prop:lowest",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every k >= 0 and rank set T in [1, k], b_|T|(T) equals the number of valid label tuples for T",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_D_lowest_coeff",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_lowest_nonconsec",
+      "tex_label": "cor:lowest_nonconsec",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every k >= 0 and non-consecutive rank set T in [1, k], b_|T|(T) = prod_{t in T} t",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_D_lowest_nonconsec",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_shifted_block",
+      "tex_label": "lem:shifted_block",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for all a, L >= 0 and D, strictly positive bounded blocks on [a+1, a+L] with internal descent set D number C(a + L, L) times #{sigma in S_L : Des(sigma) = D}",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.shifted_nonzero_block_count",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_top",
+      "tex_label": "prop:top",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every k >= 0 and nonempty T in [1, k] with m = max T, b_m(T) = #{sigma in S_m : Des(sigma) = T \\ {m}}",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_D_top_coeff",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_interval",
+      "tex_label": "prop:interval",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for r >= 1, s >= 0, and every d >= 0, b_d([r, r+s]) = C(r+s, d) C(d-1, s) for d >= s + 1 and 0 otherwise (Sundaram Theorem 3.7)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.sundaram_thm37_interval",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_fullranks",
+      "tex_label": "cor:fullranks",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for s >= 0 and d >= 0, b_d([1, s+1]) = 1 if d = s + 1 and 0 otherwise",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.stanley_full_ranks",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_missing",
+      "tex_label": "prop:missing",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for r >= 1, s >= 1, k = r + s and every d >= 0, closed form of b_d([1, k] \\ {r})",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; holds for integers r >= 1, s >= 1, k = r + s, and every d >= 0.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_duality",
+      "tex_label": "cor:duality",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for r >= 1, s >= 1 and every d >= 0, removing r or s from [1, r + s] gives the same beta coefficient",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.lemma_P_symmetry",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; holds for integers r >= 1, s >= 1, and every d >= 0.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_zeroset_coeff",
+      "tex_label": "prop:zeroset_coeff",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for every k >= 0, rank set T in [1, k], and d >= 0, b_d(T) equals the sum of zero-set weights over admissible zero sets Z with k - |Z| = d",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_F_zero_set_coeff",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_odd_coeff_rec",
+      "tex_label": "prop:odd_coeff_rec",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for all m >= 0 and d >= 0, coefficient recurrence for b_d({1, 3, ..., 2m+1}) in terms of Euler numbers E_{2j+1}",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_G_odd_coeff_recurrence",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_odd_rec",
+      "tex_label": "prop:odd_rec",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for all m >= 0 and integer x, polynomial recurrence for P_{m+1}(x) = beta({1, 3, ..., 2m+1})(x)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_G_odd_recurrence",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_even_rec",
+      "tex_label": "prop:even_rec",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for all m >= 0 and integer x, polynomial recurrence for Q_{m+1}(x) = beta({2, 4, ..., 2m+2})(x)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_H_even_recurrence",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_kitaev_coeff",
+      "tex_label": "cor:kitaev_coeff",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for all m >= 0 and d >= 0, b_d({1, 3, ..., 2m-1}) equals the degree-d coefficient of Kitaev and Remmel's A_{2m}(x)",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.theorem_G_kitaev_remmel_coeff",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_odd_eval1",
+      "tex_label": "cor:odd_eval1",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "for every m >= 0, P_m(1) = E_{2m}",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.corollary_G_odd_eval_one",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_even_eval1",
+      "tex_label": "cor:even_eval1",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "for every m >= 0, Q_m(1) = (2m + 1) E_{2m}",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.corollary_H_even_eval_one",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_table",
+      "tex_label": "prop:table",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for each of the seven rank sets in Table 1, every displayed term c x^d of beta(T)(x) satisfies b_d(T) = c",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.table30_exact_values",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed coefficients (no binders or premises).",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_table_a",
+      "tex_label": "prop:table_a",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for each of the seven rank sets in Table 1, every displayed multiplicity in the a_d(T) column equals a_d(T), with a_2({1}) = 0",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.table30_aCoeff_exact_values",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed multiplicities and a_2({1}) = 0 (no binders or premises).",
+      "artifact_ids": []
+    },
+    {
+      "id": "conj_logconcave",
+      "tex_label": "conj:logconcave",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "every beta(T) has a log-concave coefficient sequence",
+      "tier": "open",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "The general statement is open. The finite check in compute.py covers the rank sets specified in the paper.",
+      "artifact_ids": []
+    }
+  ]
+}

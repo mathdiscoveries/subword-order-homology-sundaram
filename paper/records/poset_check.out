@@ -1,0 +1,8 @@
+n  k  words  rank sets  Moebius mismatches  chain mismatches  largest Betti  seconds
+2  7  254  127  0  0  2031  0.1
+3  5  363  31  0  0  1232  0.1
+4  4  340  15  0  0  801  0.0
+5  3  155  7  0  0  176  0.0
+6  3  258  7  0  0  325  0.0
+total (n, T) pairs 187, mismatches 0
+Planted error, unbroken blocks in place of subwords, n = 2, k = 5: of 31 rank sets, Moebius mismatches 18, chain mismatches 22

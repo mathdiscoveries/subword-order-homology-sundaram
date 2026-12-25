@@ -1,0 +1,19 @@
+Statement C: 1023 rank sets in [1, 10], n = 2 to 9: a negative a_d in 0 sets; character mismatches 0
+Table of beta(T) as the records print it:
+  T = (1,): x; equal to the record: True
+  T = (2,): 2x + x^2; equal to the record: True
+  T = (1, 3): 3x^2 + 2x^3; equal to the record: True
+  T = (2, 4): 8x^2 + 12x^3 + 5x^4; equal to the record: True
+  T = (1, 3, 5): 15x^3 + 30x^4 + 16x^5; equal to the record: True
+  T = (2, 4, 6): 48x^3 + 152x^4 + 166x^5 + 61x^6; equal to the record: True
+  T = (1, 3, 5, 7): 105x^4 + 420x^5 + 588x^6 + 272x^7; equal to the record: True
+g(6, d), d = 0..6: [1, -1, 1, 10, 20, 9, 1]; equal to the record: True
+a_d((1, 3)), d = 2..: [3, 2]; equal to the record: True
+a_d((2, 4)), d = 2..: [13, 22, 5]; equal to the record: True
+a_d((1, 3, 5)), d = 2..: [30, 155, 110, 16]; equal to the record: True
+Verdict point 1: g(1, 2) = 0, while (-1)^1 + g(0, 2) = -1; the display fails at k = 1
+  it holds for k = 2 to 14: True
+  closed form (1 + (-1)^k)/2 for k = 1 to 14: True
+Verdict point 2: rank sets in [1, 10] with c_1 = b_1 + (-1)^|T| negative: 502 of 1023
+Verdict point 6: at n = 2, H + (-1)^|T| V has dimension 0 for T = [1, k] at k in [1, 3, 5, 7, 9] (k from 1 to 9)
+  for T = {1}: a_d = {}, so the module is the empty one
