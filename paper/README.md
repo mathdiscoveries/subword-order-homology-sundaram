@@ -5,10 +5,8 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Generate the paper's numerical evidence using exact integer arithmetic. | Section 4; Appendix B | 1 s |
-| `paper/figures/make_discovery_architecture.py` | Section 1 Discovery and Proof Architecture: (i) what was found, (ii) how it was found, (iii) how each part is proved, at 1:1 print scale for a full-width figure (7.0 in x 4.05 in). | not named in the text | 2 s |
-| `paper/figures/make_hero_graphic.py` | Page-1 hero banner: rank selection, the alternating sum, the descent model and the module it gives, at 1:1 print scale (6.51 in x 1.60 in). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for standalone `compute.py` scripts. | not named in the text | used by `compute.py` |
-| `paper/subword_math.py` | Exact integer model of the paper's objects, shared by compute.py and the figures. | Appendix B | used by `compute.py`, `figures/make_hero_graphic.py` |
+| `paper/subword_math.py` | Exact integer model of the paper's objects, shared by compute.py and the figures. | Appendix B | used by `compute.py` |
 
 ## What rests on a program
 
@@ -16,8 +14,8 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 
 A folder that the paper names is here inside `paper/`: `records/` is `paper/records/`.
 
