@@ -6,6 +6,11 @@ These are the programs of the paper, with the files they read and write. The Lea
 | --- | --- | --- | --- |
 | `paper/compute.py` | Generate the paper's numerical evidence using exact integer arithmetic. | Section 4; Appendix B | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for standalone `compute.py` scripts. | not named in the text | used by `compute.py` |
+| `paper/records/homology_check.py` | Compute the true homology of the order complex, in every dimension. | not named in the text | not run for this page |
+| `paper/records/poset_check.py` | Build the actual posets of words and compare them with beta(T)(n - 1). | not named in the text | not run for this page |
+| `paper/records/statement_a.py` | Test Statement A for every rank set T, by two exact routes. | not named in the text | not run for this page |
+| `paper/records/statement_c.py` | Test Statement C's arithmetic, and compare constants with the records. | not named in the text | not run for this page |
+| `paper/records/subword.py` | The objects of this page, built from their definitions, in exact arithmetic. | not named in the text | not run for this page; used by `records/homology_check.py`, `records/poset_check.py`, `records/statement_a.py`, `records/statement_c.py` |
 | `paper/subword_math.py` | Exact integer model of the paper's objects, shared by compute.py and the figures. | Appendix B | used by `compute.py` |
 
 ## What rests on a program
@@ -15,11 +20,25 @@ The paper's list of its claims ties no statement to a program.
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
-They need Python 3 and no other package.
+They need Python 3 and numpy.
 
 A folder that the paper names is here inside `paper/`: `records/` is `paper/records/`.
 
 The paper also names files that are not here. Not complete, or not here at all: `records/`.
+
+## Copies with changes
+
+Programs of which more than a comment is changed:
+
+- `records/subword.py`: a copy; a working word in its opening note is put in plain words. SHA-256 of the original: `00b934a939f8bb2e423ebf07c1690341c6f245dcdcaa1d9f0a9ebb9fd3e6eaf0`; of this copy: `0161b74d663fb98886f9622e05a00098bf9d35533d1e21bbd08c389d64096a1e`.
+- `records/statement_c.py`: a copy; its opening note names an earlier check in plain words. SHA-256 of the original: `33ad2bb5efced0db8fd6ababd1ad1ec53cbfa20693f9e566ee87b534882815b4`; of this copy: `35016046293d398c8b66f7e1e0a1dc779f8e6b58af1978ae76077aa2c2eef71b`.
+
+## What was run again
+
+On 25 December 2026, on a Mac, the four programs of `records/` ran in full from
+this folder, `records/statement_a.py` as `python -B statement_a.py -b 11 -t 19`
+and the other three without options. Each printed its record in `records/`
+again; only the printed times differ.
 
 These files belong to the edition 2026-12-13-v7 of the paper.
 
