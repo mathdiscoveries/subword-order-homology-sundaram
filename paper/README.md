@@ -28,19 +28,12 @@ The paper also names files that are not here. Not complete, or not here at all: 
 
 ## Copies with changes
 
-Programs of which more than a comment is changed:
+Programs supplied with changes:
 
 - `records/subword.py`: a copy; a working word in its opening note is put in plain words. SHA-256 of the original: `00b934a939f8bb2e423ebf07c1690341c6f245dcdcaa1d9f0a9ebb9fd3e6eaf0`; of this copy: `0161b74d663fb98886f9622e05a00098bf9d35533d1e21bbd08c389d64096a1e`.
 - `records/statement_c.py`: a copy; its opening note names an earlier check in plain words. SHA-256 of the original: `33ad2bb5efced0db8fd6ababd1ad1ec53cbfa20693f9e566ee87b534882815b4`; of this copy: `35016046293d398c8b66f7e1e0a1dc779f8e6b58af1978ae76077aa2c2eef71b`.
 
-## What was run again
-
-On 25 December 2026, on a Mac, the four programs of `records/` ran in full from
-this folder, `records/statement_a.py` as `python -B statement_a.py -b 11 -t 19`
-and the other three without options. Each printed its record in `records/`
-again; only the printed times differ.
-
-These files belong to the edition 2026-12-13-v7 of the paper.
+These files belong to the edition 2026-12-28-v8 of the paper.
 
 ## Checksums
 
@@ -48,4 +41,4 @@ These files belong to the edition 2026-12-13-v7 of the paper.
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `01b1683024f0df36bb6aceef8cc171ddcc1d50446d04efcf7fab0fe986e7df8d`; of this copy: `f240418358a9185b4bb35f4579852e8c5d9c86a60a99ae122e477a629f5e0307`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `d13a22ec951cf0d7007b8b587783c3ad0da184e279d0b5b6fc9b30f3dfed8fd9`; of this copy: `44ee7d6c54682f2551b6c258fc27dd9235307a2d26b2eb0bf848ef55b43c54b0`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `590eb41d065b3fb1b777d084946e0969d73a4ff84887bb4dd0f69b84eba491cf`; of this copy: `d7a6e8faaec5571f871482bd2ef34adef12abd0aef0c3b7b773644acb80b81b0`.

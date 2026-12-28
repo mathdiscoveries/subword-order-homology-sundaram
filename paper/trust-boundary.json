@@ -1780,24 +1780,6 @@
       "disposition": "x ^ i in NEval raises integer x : Int to natural exponent i : Nat; no real power or logarithm occurs."
     },
     {
-      "decl": "SubwordOrderHomologySundaram.fallingFact",
-      "trap": "nat_sub",
-      "operand_key": "f - (d : Int)",
-      "guarded_obligation": "none: integer subtraction with explicit Nat-to-Int cast",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "fallingFact casts natural d : Nat to Int before subtracting from integer f : Int; no natural-number truncation occurs."
-    },
-    {
-      "decl": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
-      "trap": "nat_sub",
-      "operand_key": "(m : Int) - 1",
-      "guarded_obligation": "none: m cast to Int before subtracting 1",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Natural alphabet size m : Nat is cast to Int before subtracting 1, so m = 0 supplies -1 with no natural-number truncation."
-    },
-    {
       "decl": "SubwordOrderHomologySundaram.theorem_A_eval",
       "trap": "real_log_rpow",
       "operand_key": "^ nzCount",
@@ -1808,48 +1790,12 @@
     },
     {
       "decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
-      "trap": "nat_sub",
-      "operand_key": "f - 1",
-      "guarded_obligation": "none: the subtraction is in Int",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "f - 1 subtracts 1 in Int because binder f : Int is an integer; no natural-number truncation occurs."
-    },
-    {
-      "decl": "SubwordOrderHomologySundaram.pow_sub_one_eq_sum_fallingFact",
       "trap": "real_log_rpow",
       "operand_key": "^ m",
       "guarded_obligation": "none: integer base raised to natural exponent",
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "(f - 1) ^ m raises integer f - 1 : Int to natural exponent m : Nat; no real power or logarithm occurs."
-    },
-    {
-      "decl": "SubwordOrderHomologySundaram.theorem_C_character_identity",
-      "trap": "nat_sub",
-      "operand_key": "- 1",
-      "guarded_obligation": "none: the subtraction is in Int",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Both occurrences of f - 1 subtract 1 in Int because the binder f : Int is an integer, as in the paper; nothing is truncated."
-    },
-    {
-      "decl": "SubwordOrderHomologySundaram.theorem_C_sn_truncated",
-      "trap": "nat_sub",
-      "operand_key": "(f : Int) - 1",
-      "guarded_obligation": "none: f cast to Int before subtracting 1",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Both occurrences cast natural fixed-point count f : Nat to Int before subtracting 1, so f = 0 supplies the integer -1 with no natural-number truncation."
-    },
-    {
-      "decl": "SubwordOrderHomologySundaram.lemma_P_single_missing_rank",
-      "trap": "nat_sub",
-      "operand_key": "(choose (r + s) r : Int) - 1",
-      "guarded_obligation": "none: choose cast to Int before subtracting 1",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "choose (r + s) r : Nat is cast to Int before subtracting 1, performing exact integer subtraction with no natural-number truncation."
     },
     {
       "decl": "SubwordOrderHomologySundaram.nonzeroRunsAux",
@@ -1949,6 +1895,78 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "x ^ (2 * j + 1) raises integer x : Int to natural exponent 2 * j + 1 : Nat; no real power occurs."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.alphaCoeffFrom_eq_zero_of_gt",
+      "trap": "nat_sub",
+      "operand_key": "- prev",
+      "guarded_obligation": "prev <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hpk : prev <= k makes k - prev the exact difference."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.alphaEvalFrom_eq_sumNat",
+      "trap": "nat_sub",
+      "operand_key": "- prev",
+      "guarded_obligation": "prev <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hpk : prev <= k makes k - prev the exact difference."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.alphaEvalRingFrom_eq_sumNatRing",
+      "trap": "nat_sub",
+      "operand_key": "- prev",
+      "guarded_obligation": "prev <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hpk : prev <= k makes k - prev the exact difference."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.choose_mul_succ_eq",
+      "trap": "nat_sub",
+      "operand_key": "- k",
+      "guarded_obligation": "k <= n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hk : k <= n makes n + 1 - k the exact difference."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.descentsFrom_append_decomp",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "blk is nonempty",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hne : blk ≠ [] gives blk.length >= 1, so i + blk.length - 1 is the exact last position."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.descentsFrom_of_all_pos",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "blk is nonempty",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis hne : blk ≠ [] gives blk.length >= 1, so start + blk.length - 1 is the exact last position."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.polyMulAux_eq_sumNat",
+      "trap": "nat_sub",
+      "operand_key": "- j",
+      "guarded_obligation": "j <= a",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The sum runs over j < a + 1, so j <= a and a + b - j is the exact difference."
+    },
+    {
+      "decl": "SubwordOrderHomologySundaram.polyMul_eq_sumNat",
+      "trap": "nat_sub",
+      "operand_key": "- j",
+      "guarded_obligation": "j <= d",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The sum runs over j < d + 1, so j <= d and d - j is the exact difference."
     }
   ],
   "external_artifacts": [],
@@ -2027,7 +2045,8 @@
       "lean_decl": "SubwordOrderHomologySundaram.isSubword_iff_sublist",
       "partial_lean_decl": "",
       "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
-      "artifact_ids": []
+      "artifact_ids": [],
+      "not_compared": true
     },
     {
       "id": "prop_count",
@@ -2039,7 +2058,8 @@
       "lean_decl": "SubwordOrderHomologySundaram.sundaram_thm25_subword_count",
       "partial_lean_decl": "",
       "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
-      "artifact_ids": []
+      "artifact_ids": [],
+      "not_compared": true
     },
     {
       "id": "cor_eval",
@@ -2195,7 +2215,8 @@
       "lean_decl": "SubwordOrderHomologySundaram.refutation_E_hn_coeff_nonzero",
       "partial_lean_decl": "",
       "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
-      "artifact_ids": []
+      "artifact_ids": [],
+      "not_compared": true
     },
     {
       "id": "prop_hnfrob",
@@ -2207,6 +2228,44 @@
       "lean_decl": "",
       "partial_lean_decl": "",
       "assumptions": "Written proof for n >= 2 and finite nonempty rank set T from the Conjecture 1.2 module theorem and the characteristic of V; the value beta(T)(-1) is Lean (refutation_E_hn_coeff_nonzero), the symmetric function step is not formalized.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_table",
+      "tex_label": "prop:table",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for each of the seven rank sets in Table 1, every displayed term c x^d of beta(T)(x) satisfies b_d(T) = c",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.table30_exact_values",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed coefficients (no binders or premises).",
+      "artifact_ids": [],
+      "not_compared": true
+    },
+    {
+      "id": "prop_table_a",
+      "tex_label": "prop:table_a",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "for each of the seven rank sets in Table 1, every displayed multiplicity in the a_d(T) column equals a_d(T), with a_2({1}) = 0",
+      "tier": "lean_kernel",
+      "lean_decl": "SubwordOrderHomologySundaram.table30_aCoeff_exact_values",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed multiplicities and a_2({1}) = 0 (no binders or premises).",
+      "artifact_ids": [],
+      "not_compared": true
+    },
+    {
+      "id": "conj_logconcave",
+      "tex_label": "conj:logconcave",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "every beta(T) has a log-concave coefficient sequence",
+      "tier": "open",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "The general statement is open. The finite check in compute.py covers the rank sets specified in the paper.",
       "artifact_ids": []
     },
     {
@@ -2279,7 +2338,8 @@
       "lean_decl": "SubwordOrderHomologySundaram.stanley_full_ranks",
       "partial_lean_decl": "",
       "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
-      "artifact_ids": []
+      "artifact_ids": [],
+      "not_compared": true
     },
     {
       "id": "prop_missing",
@@ -2387,42 +2447,6 @@
       "lean_decl": "SubwordOrderHomologySundaram.corollary_H_even_eval_one",
       "partial_lean_decl": "",
       "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only.",
-      "artifact_ids": []
-    },
-    {
-      "id": "prop_table",
-      "tex_label": "prop:table",
-      "in_main": false,
-      "in_abstract": false,
-      "paper_claim": "for each of the seven rank sets in Table 1, every displayed term c x^d of beta(T)(x) satisfies b_d(T) = c",
-      "tier": "lean_kernel",
-      "lean_decl": "SubwordOrderHomologySundaram.table30_exact_values",
-      "partial_lean_decl": "",
-      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed coefficients (no binders or premises).",
-      "artifact_ids": []
-    },
-    {
-      "id": "prop_table_a",
-      "tex_label": "prop:table_a",
-      "in_main": false,
-      "in_abstract": false,
-      "paper_claim": "for each of the seven rank sets in Table 1, every displayed multiplicity in the a_d(T) column equals a_d(T), with a_2({1}) = 0",
-      "tier": "lean_kernel",
-      "lean_decl": "SubwordOrderHomologySundaram.table30_aCoeff_exact_values",
-      "partial_lean_decl": "",
-      "assumptions": "Pure-core Lean 4 kernel and the definitions of the paper only; unconditional closed kernel equality of the displayed multiplicities and a_2({1}) = 0 (no binders or premises).",
-      "artifact_ids": []
-    },
-    {
-      "id": "conj_logconcave",
-      "tex_label": "conj:logconcave",
-      "in_main": false,
-      "in_abstract": false,
-      "paper_claim": "every beta(T) has a log-concave coefficient sequence",
-      "tier": "open",
-      "lean_decl": "",
-      "partial_lean_decl": "",
-      "assumptions": "The general statement is open. The finite check in compute.py covers the rank sets specified in the paper.",
       "artifact_ids": []
     }
   ]
